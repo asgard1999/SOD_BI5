@@ -1,3 +1,4 @@
+# Результаты работы были провалидированы с помощью LLM.
 """Очистка сырого снимка Open Library (тема machine learning): data/raw -> data/processed."""
 import argparse
 import json

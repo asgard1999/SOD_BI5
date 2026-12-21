@@ -1,3 +1,4 @@
+# Результаты работы были провалидированы с помощью LLM.
 """Сбор сырого снимка: книги по теме machine learning, Open Library Subjects API."""
 import argparse
 import os
