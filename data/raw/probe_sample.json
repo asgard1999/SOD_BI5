@@ -1,0 +1,434 @@
+{
+ "key": "/subjects/machine_learning",
+ "name": "machine learning",
+ "subject_type": "subject",
+ "solr_query": "subject_key:\"machine_learning\"",
+ "work_count": 1794,
+ "works": [
+  {
+   "key": "/works/OL20730220W",
+   "title": "Advanced Computing and Systems for Security",
+   "edition_count": 18,
+   "cover_id": 9415738,
+   "cover_edition_key": "OL28035822M",
+   "subject": [
+    "Computer security",
+    "Machine learning",
+    "Computational intelligence",
+    "Computer science",
+    "Computer networks",
+    "Computers, access control"
+   ],
+   "ia_collection": [],
+   "printdisabled": false,
+   "lending_edition": "",
+   "lending_identifier": "",
+   "authors": [
+    {
+     "key": "/authors/OL7885304A"
+    },
+    {
+     "key": "/authors/OL3345550A"
+    },
+    {
+     "key": "/authors/OL408521A"
+    },
+    {
+     "key": "/authors/OL7161926A"
+    }
+   ],
+   "first_publish_year": 2015,
+   "ia": null,
+   "public_scan": false,
+   "has_fulltext": false
+  },
+  {
+   "key": "/works/OL1894140W",
+   "title": "Advances in artificial intelligence",
+   "edition_count": 13,
+   "cover_id": 2226698,
+   "cover_edition_key": "OL966632M",
+   "subject": [
+    "Congresses",
+    "Artificial intelligence",
+    "Machine learning",
+    "Computer science"
+   ],
+   "ia_collection": [
+    "internetarchivebooks",
+    "johnshopkins-ol",
+    "printdisabled",
+    "rochester-ol",
+    "universityofarizona-ol"
+   ],
+   "printdisabled": true,
+   "lending_edition": "",
+   "lending_identifier": "",
+   "authors": [
+    {
+     "key": "/authors/OL226731A"
+    }
+   ],
+   "first_publish_year": 1996,
+   "ia": "advancesinartifi0000cana_c8a5",
+   "public_scan": false,
+   "has_fulltext": true,
+   "availability": {
+    "status": "private",
+    "available_to_browse": false,
+    "available_to_borrow": false,
+    "available_to_waitlist": false,
+    "is_printdisabled": true,
+    "is_readable": false,
+    "is_lendable": false,
+    "is_previewable": true,
+    "identifier": "advancesinartifi0000cana_c8a5",
+    "isbn": "3540403000",
+    "oclc": null,
+    "openlibrary_work": "OL1894140W",
+    "openlibrary_edition": "OL22540352M",
+    "last_loan_date": null,
+    "num_waitlist": null,
+    "last_waitlist_date": null,
+    "is_restricted": true,
+    "is_browseable": false,
+    "__src__": "core.models.lending.get_availability"
+   }
+  },
+  {
+   "key": "/works/OL20771039W",
+   "title": "Machine Learning Paradigms",
+   "edition_count": 12,
+   "cover_id": 9695065,
+   "cover_edition_key": "OL28109745M",
+   "subject": [
+    "Artificial intelligence",
+    "Computational intelligence",
+    "Machine learning",
+    "Immune system",
+    "Data mining"
+   ],
+   "ia_collection": [],
+   "printdisabled": false,
+   "lending_edition": "",
+   "lending_identifier": "",
+   "authors": [
+    {
+     "key": "/authors/OL7915164A"
+    },
+    {
+     "key": "/authors/OL6957418A"
+    }
+   ],
+   "first_publish_year": 2015,
+   "ia": null,
+   "public_scan": false,
+   "has_fulltext": false
+  },
+  {
+   "key": "/works/OL16931721W",
+   "title": "Machine Learning and Data Mining in Pattern Recognition",
+   "edition_count": 12,
+   "cover_id": 2220587,
+   "cover_edition_key": "OL9348690M",
+   "subject": [
+    "Computer vision",
+    "Computer science",
+    "Database management",
+    "Optical pattern recognition",
+    "Information storage and retrieval systems",
+    "Artificial intelligence",
+    "Pattern perception",
+    "Machine learning",
+    "Data mining",
+    "Image processing",
+    "Pattern recognition systems",
+    "Congresses",
+    "Artificial Intelligence (incl. Robotics)",
+    "Computer software",
+    "Data Mining and Knowledge Discovery",
+    "Algorithm Analysis and Problem Complexity",
+    "Nonfiction"
+   ],
+   "ia_collection": [],
+   "printdisabled": false,
+   "lending_edition": "",
+   "lending_identifier": "",
+   "authors": [
+    {
+     "key": "/authors/OL3177574A"
+    },
+    {
+     "key": "/authors/OL7938578A"
+    }
+   ],
+   "first_publish_year": 2003,
+   "ia": null,
+   "public_scan": false,
+   "has_fulltext": false
+  },
+  {
+   "key": "/works/OL25863177W",
+   "title": "Machine Learning and Knowledge Discovery in Databases",
+   "edition_count": 11,
+   "cover_id": null,
+   "cover_edition_key": null,
+   "subject": [
+    "Machine learning",
+    "Data mining",
+    "Databases"
+   ],
+   "ia_collection": [],
+   "printdisabled": false,
+   "lending_edition": "",
+   "lending_identifier": "",
+   "authors": [
+    {
+     "key": "/authors/OL7117457A"
+    },
+    {
+     "key": "/authors/OL7201406A"
+    },
+    {
+     "key": "/authors/OL7873069A"
+    },
+    {
+     "key": "/authors/OL7873070A"
+    },
+    {
+     "key": "/authors/OL7833855A"
+    }
+   ],
+   "first_publish_year": 2015,
+   "ia": null,
+   "public_scan": false,
+   "has_fulltext": false
+  },
+  {
+   "key": "/works/OL21598239W",
+   "title": "First Course in Machine Learning",
+   "edition_count": 11,
+   "cover_id": 13198952,
+   "cover_edition_key": "OL34612797M",
+   "subject": [
+    "Machine learning"
+   ],
+   "ia_collection": [
+    "internetarchivebooks",
+    "printdisabled"
+   ],
+   "printdisabled": true,
+   "lending_edition": "",
+   "lending_identifier": "",
+   "authors": [
+    {
+     "key": "/authors/OL3133875A"
+    },
+    {
+     "key": "/authors/OL3154391A"
+    }
+   ],
+   "first_publish_year": 2011,
+   "ia": "firstcourseinmac0000roge",
+   "public_scan": false,
+   "has_fulltext": true,
+   "availability": {
+    "status": "private",
+    "available_to_browse": false,
+    "available_to_borrow": false,
+    "available_to_waitlist": false,
+    "is_printdisabled": true,
+    "is_readable": false,
+    "is_lendable": false,
+    "is_previewable": true,
+    "identifier": "firstcourseinmac0000roge",
+    "isbn": "9781498738569",
+    "oclc": null,
+    "openlibrary_work": "OL21598239W",
+    "openlibrary_edition": "OL29325145M",
+    "last_loan_date": null,
+    "num_waitlist": null,
+    "last_waitlist_date": null,
+    "is_restricted": true,
+    "is_browseable": false,
+    "__src__": "core.models.lending.get_availability"
+   }
+  },
+  {
+   "key": "/works/OL19739974W",
+   "title": "Introduction to machine learning with applications in information security",
+   "edition_count": 11,
+   "cover_id": 14766282,
+   "cover_edition_key": "OL37985028M",
+   "subject": [
+    "Information networks",
+    "Security measures",
+    "Machine learning"
+   ],
+   "ia_collection": [],
+   "printdisabled": false,
+   "lending_edition": "",
+   "lending_identifier": "",
+   "authors": [
+    {
+     "key": "/authors/OL2740849A"
+    }
+   ],
+   "first_publish_year": 2017,
+   "ia": null,
+   "public_scan": false,
+   "has_fulltext": false
+  },
+  {
+   "key": "/works/OL4981638W",
+   "title": "Perceptrons",
+   "edition_count": 11,
+   "cover_id": 2342681,
+   "cover_edition_key": "OL2400814M",
+   "subject": [
+    "Data processing",
+    "Geometry",
+    "Machine learning",
+    "Parallel processing (Electronic computers)",
+    "Perceptrons",
+    "Computers",
+    "Computers - Communications / Networking",
+    "Computer Books: General",
+    "Data Processing - Parallel Processing",
+    "Networking - General",
+    "Computers / Computer Science",
+    "Parallel processing (Electroni",
+    "Input-output equipment",
+    "Electronic calculating machines",
+    "Geometry, data processing",
+    "Geometry--data processing",
+    "Electronic data processing",
+    "Mathematics",
+    "Q327 .m55 1988",
+    "Q 327 m667p 1988",
+    "006.3",
+    "Automatic Data Processing",
+    "Neural networks",
+    "Artificial intelligence",
+    "Neural networks (Computer science)",
+    "Computer science"
+   ],
+   "ia_collection": [
+    "inlibrary",
+    "internetarchivebooks",
+    "printdisabled"
+   ],
+   "printdisabled": true,
+   "lending_edition": "OL10238372M",
+   "lending_identifier": "perceptronsintro0000mins",
+   "authors": [
+    {
+     "key": "/authors/OL1076682A"
+    },
+    {
+     "key": "/authors/OL548353A"
+    },
+    {
+     "key": "/authors/OL14052757A"
+    }
+   ],
+   "first_publish_year": 1969,
+   "ia": "perceptronsintro0000mins",
+   "public_scan": false,
+   "has_fulltext": true,
+   "availability": {
+    "status": "borrow_available",
+    "available_to_browse": true,
+    "available_to_borrow": false,
+    "available_to_waitlist": false,
+    "is_printdisabled": true,
+    "is_readable": false,
+    "is_lendable": true,
+    "is_previewable": true,
+    "identifier": "perceptronsintro0000mins",
+    "isbn": "0262631113",
+    "oclc": null,
+    "openlibrary_work": "OL4981638W",
+    "openlibrary_edition": "OL10238372M",
+    "last_loan_date": null,
+    "num_waitlist": null,
+    "last_waitlist_date": null,
+    "is_restricted": true,
+    "is_browseable": true,
+    "__src__": "core.models.lending.get_availability"
+   }
+  },
+  {
+   "key": "/works/OL20686884W",
+   "title": "Machine Learning and Knowledge Discovery in Databases",
+   "edition_count": 10,
+   "cover_id": 9359802,
+   "cover_edition_key": "OL27971429M",
+   "subject": [
+    "Machine learning",
+    "Data mining",
+    "Databases",
+    "Information retrieval",
+    "Information organization",
+    "Pattern perception",
+    "Artificial Intelligence (incl. Robotics)",
+    "Computer science",
+    "Computational complexity",
+    "Information storage and retrieval systems",
+    "Artificial intelligence",
+    "Optical pattern recognition",
+    "Data Mining and Knowledge Discovery",
+    "Discrete Mathematics in Computer Science",
+    "Probability and Statistics in Computer Science"
+   ],
+   "ia_collection": [],
+   "printdisabled": false,
+   "lending_edition": "",
+   "lending_identifier": "",
+   "authors": [
+    {
+     "key": "/authors/OL7850775A"
+    },
+    {
+     "key": "/authors/OL3872553A"
+    },
+    {
+     "key": "/authors/OL7833854A"
+    },
+    {
+     "key": "/authors/OL7850776A"
+    }
+   ],
+   "first_publish_year": 2013,
+   "ia": null,
+   "public_scan": false,
+   "has_fulltext": false
+  },
+  {
+   "key": "/works/OL9767369W",
+   "title": "Machine learning",
+   "edition_count": 9,
+   "cover_id": 10332285,
+   "cover_edition_key": "OL28678533M",
+   "subject": [
+    "Algorithms",
+    "Machine learning",
+    "Q325.5 .m368 2015",
+    "006.3/1"
+   ],
+   "ia_collection": [],
+   "printdisabled": false,
+   "lending_edition": "",
+   "lending_identifier": "",
+   "authors": [
+    {
+     "key": "/authors/OL3756600A"
+    }
+   ],
+   "first_publish_year": 2009,
+   "ia": null,
+   "public_scan": false,
+   "has_fulltext": false
+  }
+ ]
+}

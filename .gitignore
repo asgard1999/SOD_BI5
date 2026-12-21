@@ -9,8 +9,5 @@ __pycache__/
 .ipynb_checkpoints/
 .pytest_cache/
 
-# Результаты будущих этапов
-data/processed/
-
 # Системные файлы
 .DS_Store
