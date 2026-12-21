@@ -22,16 +22,18 @@ def get_json(url, params=None, headers=None):
     for attempt in range(1, RETRIES + 1):
         try:
             response = requests.get(url, params=params, headers=headers, timeout=TIMEOUT)
-            if response.status_code == 429 or response.status_code >= 500:
-                raise requests.HTTPError(f"HTTP {response.status_code}", response=response)
-            response.raise_for_status()
-            return response.json()
-        except (requests.Timeout, requests.ConnectionError, requests.HTTPError) as err:
-            if attempt == RETRIES:
-                raise
-            wait = PAUSE_SEC * 2 ** attempt
-            print(f"Ошибка запроса ({err}), повтор {attempt}/{RETRIES - 1} через {wait:.0f} с")
-            time.sleep(wait)
+            retry = response.status_code == 429 or response.status_code >= 500
+            if not retry:
+                response.raise_for_status()  # прочие 4xx: исключение без повторов
+                return response.json()
+            error = f"HTTP {response.status_code}"
+        except (requests.Timeout, requests.ConnectionError) as err:
+            error = str(err)
+        if attempt == RETRIES:
+            raise RuntimeError(f"Запрос не удался после {RETRIES} попыток: {error}")
+        wait = PAUSE_SEC * 2 ** attempt
+        print(f"Ошибка запроса ({error}), повтор {attempt}/{RETRIES - 1} через {wait:.0f} с")
+        time.sleep(wait)
 
 
 def parse_work(work):
