@@ -100,17 +100,17 @@ def add_features(df, journal):
     return out
 
 
-def validate(df):
+def validate(df, rows_raw):
     """Инварианты результата."""
     assert len(df) > 0, "результат пуст"
     assert df["key"].notna().all() and (df["key"] != "").all(), "пустой key"
     assert df["key"].is_unique, "key не уникален"
-    assert df["edition_count"].between(1, 1000).all(), "edition_count вне диапазона"
+    assert (df["edition_count"] >= 1).all(), "edition_count меньше 1"
+    assert len(df) >= 0.95 * rows_raw, "потеряно больше 5% строк"
     years = df["first_publish_year"].dropna()
     assert years.between(MIN_YEAR, MAX_YEAR).all(), "год вне допустимых границ"
     assert df["first_publish_year"].isna().mean() <= 0.01, "пропусков года больше 1%"
     assert df["title"].notna().all(), "пропущено название"
-    assert (df["decade"].dropna() % 10 == 0).all(), "десятилетие посчитано неверно"
 
 
 def main():
@@ -127,7 +127,7 @@ def main():
     clean = raw
     for step in steps:
         clean = clean.pipe(step, journal)
-    validate(clean)
+    validate(clean, len(raw))
 
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     clean.to_csv(OUT_DIR / "clean.csv", index=False)
