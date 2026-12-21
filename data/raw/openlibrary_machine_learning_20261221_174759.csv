@@ -1,0 +1,1001 @@
+key,title,first_publish_year,edition_count,authors_count,has_fulltext
+/works/OL20730220W,Advanced Computing and Systems for Security,2015.0,18,4,False
+/works/OL1894140W,Advances in artificial intelligence,1996.0,13,1,True
+/works/OL20771039W,Machine Learning Paradigms,2015.0,12,2,False
+/works/OL16931721W,Machine Learning and Data Mining in Pattern Recognition,2003.0,12,2,False
+/works/OL25863177W,Machine Learning and Knowledge Discovery in Databases,2015.0,11,5,False
+/works/OL21598239W,First Course in Machine Learning,2011.0,11,2,True
+/works/OL19739974W,Introduction to machine learning with applications in information security,2017.0,11,1,False
+/works/OL4981638W,Perceptrons,1969.0,11,3,True
+/works/OL20686884W,Machine Learning and Knowledge Discovery in Databases,2013.0,10,4,False
+/works/OL9767369W,Machine learning,2009.0,9,1,False
+/works/OL21549757W,"Big Data, Data Mining, and Machine Learning",2014.0,9,1,False
+/works/OL20347411W,Machine Learning,2014.0,9,1,False
+/works/OL18567333W,Introduction to machine learning and bioinformatics,2008.0,9,4,False
+/works/OL19663805W,The Master Algorithm,2015.0,9,1,True
+/works/OL28839201W,Encyclopedia of Data Science and Machine Learning,2022.0,8,1,False
+/works/OL21250295W,Intelligent Sensor Networks,2012.0,8,2,True
+/works/OL20981845W,Maschinelles Lernen,2008.0,8,1,False
+/works/OL20684373W,Machine Learning in Medical Imaging,2014.0,8,4,False
+/works/OL19899345W,Reinforcement Learning,1992.0,8,1,False
+/works/OL20781447W,The Alignment Problem,2020.0,8,1,False
+/works/OL13631988W,KERNEL METHODS FOR PATTERN ANALYSIS,2004.0,8,3,False
+/works/OL16918858W,Natural Computing in Computational Finance,2008.0,8,1,False
+/works/OL16527532W,Evaluating Learning Algorithms,2011.0,7,1,True
+/works/OL16462005W,Machine-to-machine marketing (M3) via anonymous advertising apps anywhere anytime (A5),2012.0,7,1,True
+/works/OL3281639W,Learning algorithms,1996.0,7,4,True
+/works/OL19884962W,Machine Learning and Data Mining in Pattern Recognition,2011.0,7,1,False
+/works/OL19541947W,Deep Learning with Python,2017.0,7,3,False
+/works/OL16992201W,Genetic algorithms and genetic programming,2008.0,7,3,False
+/works/OL3961218W,Data mining,1999.0,7,3,True
+/works/OL4147338W,The Elements of Statistical Learning,2001.0,7,3,True
+/works/OL24233014W,Genius Makers,2021.0,7,1,False
+/works/OL25247992W,Deep Learning for Remote Sensing Images with Open Source Software,2020.0,7,1,False
+/works/OL19558585W,Foundations of knowledge acquisition,1992.0,7,1,False
+/works/OL17538391W,Machine Learning in Medicine,2013.0,7,1,False
+/works/OL9291621W,Learning Kernel Classifiers,2001.0,6,1,False
+/works/OL8055912W,Applied genetic programming and machine learning,2009.0,6,1,False
+/works/OL24205134W,The Beauty of Mathematics in Computer Science,2018.0,6,1,False
+/works/OL16415062W,"Machine learning forensics for law enforcement, security, and intelligence",2011.0,6,1,False
+/works/OL16932698W,Algorithmic learning theory,2001.0,6,3,False
+/works/OL16944562W,Utility-based learning from data,2009.0,6,1,False
+/works/OL21356978W,Feature Engineering for Machine Learning and Data Analytics,2018.0,6,2,False
+/works/OL21484190W,Optimal Learning,2012.0,6,2,False
+/works/OL21298679W,Learning with Uncertainty,2016.0,6,2,False
+/works/OL21319036W,Social Power of Algorithms,2018.0,6,1,False
+/works/OL21285828W,Machine Learning,2016.0,6,3,False
+/works/OL21703139W,Applied Intelligent Decision Making in Machine Learning,2020.0,6,4,False
+/works/OL21710474W,Statistics and Machine Learning Methods for EHR Data,2020.0,6,4,False
+/works/OL21710516W,Content-Based Image Classification,2020.0,6,1,False
+/works/OL22064791W,Data Science and Big Data Analytics,2018.0,6,3,False
+/works/OL4318301W,Adaptive blind signal and image processing,2002.0,6,1,False
+/works/OL20167021W,Industrial Applications of Machine Learning,2018.0,6,6,False
+/works/OL19830940W,Modern machine learning techniques and their applications in cartoon animation research,2013.0,6,1,False
+/works/OL19546858W,Machine Learning For Dummies,2016.0,6,2,True
+/works/OL17832636W,Introduction to statistical relational learning,2007.0,6,1,False
+/works/OL20749601W,Deep Learning in Computer Vision,2020.0,6,2,False
+/works/OL20713980W,Machine Learning and Knowledge Discovery in Databases,2014.0,6,4,False
+/works/OL20592150W,Density Ratio Estimation in Machine Learning,2012.0,6,3,False
+/works/OL20593524W,Probabilistic Foundations of Statistical Network Analysis,2018.0,6,1,False
+/works/OL20701934W,Shape Understanding System,2008.0,6,2,False
+/works/OL16942165W,From Curve Fitting to Machine Learning,2011.0,6,1,False
+/works/OL20593503W,Deep Learning in Biometrics,2018.0,6,1,False
+/works/OL22156782W,GIS and Machine Learning for Small Area Classifications in Developing Countries,2020.0,6,1,False
+/works/OL25261136W,Cognitive Computing Using Green Technologies,2021.0,6,4,False
+/works/OL16585190W,Foundations of machine learning,2012.0,6,1,True
+/works/OL25258438W,Smart Agriculture,2021.0,6,4,False
+/works/OL19614591W,Fuzzy learning and applications,2000.0,6,3,True
+/works/OL17581782W,Data Mining Mobile Devices,2013.0,6,1,True
+/works/OL20734171W,Hands-On Machine Learning with R,2019.0,6,2,False
+/works/OL5850674W,Gaussian processes for machine learning,2005.0,6,1,False
+/works/OL21324497W,Demystifying Big Data and Machine Learning for Healthcare,2017.0,6,3,False
+/works/OL25223199W,Data Driven Approaches for Health Care,2019.0,6,4,False
+/works/OL25227435W,Concise Introduction to Machine Learning,2019.0,6,1,False
+/works/OL17976035W,Genetic algorithms for pattern recognition,1996.0,6,2,True
+/works/OL20736125W,Machine Learning and Its Applications,2019.0,6,1,False
+/works/OL21641750W,Machine Learning for Computer and Cyber Security,2019.0,6,2,False
+/works/OL21643746W,Text Mining with Machine Learning,2019.0,6,3,False
+/works/OL22147059W,Computational Approach to Statistical Learning,2019.0,6,3,False
+/works/OL16681309W,Machine learning in image steganalysis,2012.0,6,1,False
+/works/OL21689132W,"Blockchain, Big Data and Machine Learning",2020.0,6,4,False
+/works/OL16167634W,Advances in machine learning and data mining for astronomy,2012.0,6,1,False
+/works/OL16955880W,Design and implementation of data mining tools,2008.0,6,3,True
+/works/OL20852881W,IT Convergence and Security 2017,2017.0,6,3,False
+/works/OL21688051W,Fuzzy Machine Learning Algorithms for Remote Sensing Image Classification,2020.0,6,3,False
+/works/OL25192931W,Evolutionary Multi-Objective System Design,2017.0,6,3,False
+/works/OL2716894W,Bioinformatics,1998.0,6,1,True
+/works/OL20753122W,Just Enough R!,2020.0,6,1,False
+/works/OL17492575W,Machine Learning And Knowledge Discovery For Engineering Systems Health Management,2011.0,6,1,False
+/works/OL16298766W,Reinforcement and systemic machine learning for decision making,2012.0,6,1,False
+/works/OL18297859W,Machine learning,1982.0,6,6,False
+/works/OL27087452W,Machine Learning for Criminology and Criminal Research,2022.0,5,1,False
+/works/OL28346706W,Applications of Artificial Intelligence (AI) and Machine Learning (ML) in the Petroleum Industry,2022.0,5,3,False
+/works/OL27395690W,"Artificial Intelligence and Machine Learning Applications in Civil, Mechanical, and Industrial Engineering",2019.0,5,3,False
+/works/OL26596824W,"Confluence of AI, Machine, and Deep Learning in Cyber Forensics",2020.0,5,4,False
+/works/OL25284625W,Machine Learning and Analytics in Healthcare Systems,2021.0,5,4,False
+/works/OL25279293W,Essentials of Machine Learning in Finance and Accounting,2021.0,5,4,False
+/works/OL25211526W,Signal Processing and Machine Learning for Biomedical Big Data,2018.0,5,2,False
+/works/OL25325471W,Handbook of Machine Learning for Computational Optimization,2021.0,5,1,False
+/works/OL24436011W,AI and Developing Human Intelligence,2021.0,5,2,False
+/works/OL24399006W,Deep Learning for Internet of Things Infrastructure,2021.0,5,4,False
+/works/OL25336127W,Behavior Analysis with Machine Learning Using R,2021.0,5,1,False
+/works/OL25337144W,Machine Learning Espousal in Signal Processing,2021.0,5,3,False
+/works/OL25324642W,Integrating Deep Learning Algorithms to Overcome Challenges in Big Data Analytics,2021.0,5,3,False
+/works/OL25481811W,Applications of Machine Learning in Big-Data Analytics and Cloud Computing,2021.0,5,5,False
+/works/OL25676694W,Bayesian Reasoning and Machine Learning,2012.0,5,1,False
+/works/OL25122818W,Kernel Adaptive Filtering,2010.0,5,3,False
+/works/OL25215229W,Soft Computing and Machine Learning,2019.0,5,3,False
+/works/OL23200294W,Computational trust models and machine learning,2014.0,5,3,True
+/works/OL25018211W,Relational Knowledge Discovery,2012.0,5,1,False
+/works/OL26586964W,Impacts and Challenges of Cloud Business Intelligence,2020.0,5,2,False
+/works/OL26594977W,"Smart Agricultural Services Using Deep Learning, Big Data, and IoT",2020.0,5,4,False
+/works/OL35712239W,Machine Learning Algorithms Using Scikit and TensorFlow Environments,2023.0,5,2,False
+/works/OL16282977W,Boosting,2012.0,5,1,False
+/works/OL16589295W,Cost-sensitive machine learning,2011.0,5,3,True
+/works/OL16985023W,Concept data analysis,2004.0,5,1,False
+/works/OL17366306W,Introduction to Machine Learning,2009.0,5,1,False
+/works/OL16934240W,Algorithmic learning theory,2003.0,5,3,False
+/works/OL21458561W,Elementary Introduction to Statistical Learning Theory,2011.0,5,2,False
+/works/OL21641836W,Learning Approaches in Signal Processing,2018.0,5,4,False
+/works/OL21874357W,Challenges and Applications for Implementing Machine Learning in Computer Vision,2019.0,5,2,False
+/works/OL21439358W,Knowledge Discovery with Support Vector Machines,2009.0,5,1,False
+/works/OL21574885W,Numerical Algorithms,2015.0,5,1,False
+/works/OL22144324W,Artificial Intelligence Trends for Data Analytics Using Machine Learning and Deep Learning Approaches,2020.0,5,3,False
+/works/OL22146854W,Statistical Reinforcement Learning,2012.0,5,1,False
+/works/OL19898886W,Recent Advances in Robot Learning,1996.0,5,1,False
+/works/OL17832744W,Nearest-neighbor methods in learning and vision,2005.0,5,2,False
+/works/OL17832553W,Semi-supervised learning,2006.0,5,3,False
+/works/OL18356157W,Advanced mapping of environmental data,2008.0,5,1,False
+/works/OL17568326W,Autonomous Learning Systems,2012.0,5,1,True
+/works/OL20736303W,Machine Learning,2015.0,5,1,True
+/works/OL20693428W,Machine Learning for Cyber Physical Systems,2015.0,5,3,False
+/works/OL20768211W,Deep Learning Strategies for Security Enhancement in Wireless Sensor Networks,2020.0,5,4,False
+/works/OL20700674W,Financial Signal Processing and Machine Learning,2016.0,5,3,False
+/works/OL20568637W,Lifelong Machine Learning,2016.0,5,2,False
+/works/OL20761631W,Advanced Deep Learning Applications in Big Data Analytics,2020.0,5,1,False
+/works/OL20746942W,New Age Analytics,2020.0,5,5,False
+/works/OL20761397W,Machine Learning and Deep Learning in Real-Time Applications,2020.0,5,4,False
+/works/OL20851859W,Cyber Security Cryptography and Machine Learning,2017.0,5,4,False
+/works/OL19764607W,The deep learning revolution,2018.0,5,1,False
+/works/OL9147588W,Data mining with decision trees,2007.0,5,1,False
+/works/OL17801809W,Deep Learning,2016.0,5,4,True
+/works/OL5743132W,Introduction to machine learning,2004.0,5,1,True
+/works/OL19761313W,How smart machines think,2018.0,5,1,False
+/works/OL25287830W,Machine Learning in Medicine,2021.0,5,2,False
+/works/OL18827492W,Imitation in animals and artifacts,2002.0,5,1,False
+/works/OL21279991W,Machine Ethics and Robot Ethics,2016.0,5,2,False
+/works/OL25315719W,Gene Expression Data Analysis,2021.0,5,3,False
+/works/OL25322993W,Machine Learning for Knowledge Discovery with R,2021.0,5,1,False
+/works/OL25321602W,Unsupervised Learning Approaches for Dimensionality Reduction and Data Visualization,2021.0,5,3,False
+/works/OL25339828W,Stochastic Optimization for Large-Scale Machine Learning,2021.0,5,1,False
+/works/OL24477372W,Machine Learning and Deep Learning Techniques in Wireless and Mobile Networking Systems,2021.0,5,4,False
+/works/OL20592151W,Scaling up Machine Learning,2011.0,5,2,False
+/works/OL21358895W,Machine Learning with Spark and Python,2019.0,5,1,False
+/works/OL21344833W,Inductive Learning Algorithms for Complex Systems Modeling,2017.0,5,1,False
+/works/OL25223446W,Emerging Trends in Disruptive Technology Management for Sustainable Development,2019.0,5,3,False
+/works/OL21354375W,Applied Machine Learning for Smart Data Analysis,2019.0,5,4,False
+/works/OL20747965W,Machine Learning in Cognitive Iot,2020.0,5,2,False
+/works/OL16176062W,Statistical learning and data science,2011.0,5,1,True
+/works/OL25223659W,Primer on Machine Learning Applications in Civil Engineering,2019.0,5,1,False
+/works/OL25234486W,Document Processing Using Machine Learning,2019.0,5,5,False
+/works/OL25737831W,Practical Machine Learning,2014.0,5,2,True
+/works/OL25804362W,VLSI and Hardware Implementations Using Modern Machine Learning Methods,2022.0,5,3,False
+/works/OL16214920W,Mining software specifications,2011.0,5,1,True
+/works/OL21137540W,"Perturbations, Optimization, and Statistics",2016.0,5,5,False
+/works/OL20347696W,Multi-Agent Machine Learning,2014.0,5,1,False
+/works/OL17553665W,Machine Learning for Spatial Environmental Data,2009.0,5,1,False
+/works/OL18836234W,Evolutionary computation,2000.0,5,4,False
+/works/OL25328763W,Applied Learning Algorithms for Intelligent IoT,2021.0,5,3,False
+/works/OL20734829W,Social Media Analytics for User Behavior Modeling,2020.0,5,2,False
+/works/OL16965963W,Multiple classifier systems,2002.0,5,2,False
+/works/OL8948523W,Bayesian artificial intelligence,2003.0,5,1,False
+/works/OL9075368W,Kernel based algorithms for mining huge data sets,2006.0,4,1,False
+/works/OL9382114W,Pattern Recognition and Machine Learning,1971.0,4,1,False
+/works/OL28620639W,MATLAB for Machine Learning,2017.0,4,1,False
+/works/OL27398759W,Next-Generation Wireless Networks Meet Advanced Machine Learning Applications,2018.0,4,2,False
+/works/OL27395665W,Data Management in Machine Learning Systems,2019.0,4,4,False
+/works/OL27391547W,Enhancing Software Fault Prediction with Machine Learning,2017.0,4,1,False
+/works/OL27391549W,Experience-Based Human-Computer Interactions,2017.0,4,1,False
+/works/OL27399455W,Handbook of Research on Machine and Deep Learning Applications for Cyber Security,2019.0,4,2,False
+/works/OL27392150W,Handbook of Research on Biomimicry in Information Retrieval and Knowledge Management,2017.0,4,1,False
+/works/OL27401185W,Handbook of Research on Applications and Implementations of Machine Learning Techniques,2019.0,4,1,False
+/works/OL27389964W,Handbook of Research on Machine Learning Innovations and Trends,2017.0,4,2,False
+/works/OL26503451W,Exploiting the Power of Group Differences,2019.0,4,5,False
+/works/OL4782552W,Exemplar Based Knowledge Acquisition,1989.0,4,1,True
+/works/OL4984725W,Learning from good and bad data,1988.0,4,1,False
+/works/OL25279287W,Robot Learning Human Skills and Intelligent Control Design,2021.0,4,3,False
+/works/OL25315511W,Design of Intelligent Applications Using Machine Learning and Deep Learning Techniques,2021.0,4,5,False
+/works/OL25623771W,Machine Learning and Knowledge Discovery in Databases,2015.0,4,5,False
+/works/OL25900779W,Handbook of Research on Big Data Clustering and Machine Learning,2019.0,4,1,False
+/works/OL25804766W,Big Data Management in Sensing,2021.0,4,2,False
+/works/OL25791431W,Practical AI for Cybersecurity,2021.0,4,1,False
+/works/OL25123698W,Knowledge Discovery from Data Streams,2010.0,4,1,False
+/works/OL26809992W,Handbook of Research on Automated Feature Engineering and Advanced Applications in Data Science,2021.0,4,2,False
+/works/OL26796021W,Real-Time Road Profile Identification and Monitoring,2019.0,4,5,False
+/works/OL26598457W,Deep Learning Applications in Medical Imaging,2020.0,4,2,False
+/works/OL36134338W,Predicting Pregnancy Complications Through Artificial Intelligence and Machine Learning,2023.0,4,2,False
+/works/OL36042187W,Artificial Intelligence in Bioinformatics and Chemoinformatics,2023.0,4,5,False
+/works/OL13855962W,Motivated reinforcement learning,2009.0,4,1,True
+/works/OL16571885W,Machine learning,2012.0,4,2,True
+/works/OL16965903W,Multiple classifier systems,2003.0,4,2,False
+/works/OL16960581W,Advances in large margin classifiers,2000.0,4,1,False
+/works/OL16967405W,Machine learning for email,2011.0,4,1,False
+/works/OL16921250W,Machine learning for hackers,2012.0,4,1,False
+/works/OL16932100W,Learning classifier systems,2006.0,4,5,False
+/works/OL16933303W,Machine learning for multimodal interaction,2005.0,4,2,False
+/works/OL16941624W,In order to learn,2007.0,4,2,False
+/works/OL3814610W,Explanation-based generalization of partially ordered plans,1991.0,4,1,False
+/works/OL21677726W,Machine Learning and Big Data,2020.0,4,3,False
+/works/OL21598983W,Robot Learning by Visual Observation,2017.0,4,2,True
+/works/OL21644621W,Practical Machine Learning in R,2020.0,4,2,False
+/works/OL21675205W,Implications of Artificial Intelligence for Cybersecurity,2019.0,4,5,False
+/works/OL19114775W,Algorithms for uncertainty and defeasible reasoning,1899.0,4,1,False
+/works/OL21799061W,"Machine Learning for Audio, Image and Video Analysis",2015.0,4,2,False
+/works/OL21772941W,Optimization for Machine Learning,2011.0,4,4,False
+/works/OL21457678W,Ensemble Methods,2012.0,4,1,False
+/works/OL21624904W,Ensemble Classification Methods with Applications in R,2018.0,4,3,False
+/works/OL21103177W,Fundamentals of Machine Learning for Predictive Data Analytics,2015.0,4,3,True
+/works/OL19884968W,Machine Learning and Knowledge Discovery in Databases,2012.0,4,1,False
+/works/OL19884976W,Machine Learning in Medical Imaging,2010.0,4,1,False
+/works/OL42399515W,Machine Learning in Geomechanics 1,2024.0,4,2,False
+/works/OL19827436W,Approaches to Probabilistic Model Learning for Mobile Manipulation Robots,2013.0,4,1,False
+/works/OL20156618W,Introduction to Deep Learning,2018.0,4,1,False
+/works/OL19807417W,Enhancing computer security with smart technology,2005.0,4,1,False
+/works/OL20155846W,3D Shape Analysis,2018.0,4,5,False
+/works/OL19539270W,Innovations in machine learning,2006.0,4,1,False
+/works/OL19912587W,Machine Learning with R,2013.0,4,1,True
+/works/OL19847671W,Ensemble Machine Learning,2012.0,4,1,False
+/works/OL19543610W,An Introduction to Machine Learning,2015.0,4,1,False
+/works/OL19832061W,The BOXES Methodology,2012.0,4,1,True
+/works/OL20228638W,Machine Learners,2017.0,4,1,False
+/works/OL17390819W,Multilabel Dimensionality Reduction,2012.0,4,1,False
+/works/OL17585587W,Partially Supervised Learning,2012.0,4,1,False
+/works/OL17515700W,Kernel Learning Algorithms For Face Recognition,2012.0,4,1,False
+/works/OL21086123W,Developmental Robotics,2015.0,4,3,True
+/works/OL20710202W,Machine Learning and Knowledge Discovery in Databases,2010.0,4,3,False
+/works/OL20800490W,Machine Learning in Medicine - a Complete Overview,2015.0,4,2,True
+/works/OL20592383W,Big Data and Machine Learning in Quantitative Investment,2018.0,4,1,False
+/works/OL20694667W,Machine Learning for Adaptive Many-Core Machines - A Practical Approach,2014.0,4,2,False
+/works/OL20514803W,Applications of Image Processing and Soft Computing Systems in Agriculture,2019.0,4,1,False
+/works/OL20514847W,Early Detection of Neurological Disorders Using Machine Learning Systems,2019.0,4,1,False
+/works/OL20594550W,Algorithmic Aspects of Machine Learning,2018.0,4,1,False
+/works/OL20856179W,Learning and Intelligent Optimization,2008.0,4,3,False
+/works/OL20760576W,Handbook of Research on Disease Prediction Through Data Analytics and Machine Learning,2020.0,4,2,False
+/works/OL20761432W,AI Innovation in Medical Imaging Diagnostics,2020.0,4,1,False
+/works/OL17801808W,Understanding Machine Learning,2014.0,4,2,True
+/works/OL4304603W,C4.5,1993.0,4,2,True
+/works/OL19542557W,Deep Learning with R,2018.0,4,3,True
+/works/OL3573584W,Algorithmic learning theory,1993.0,4,4,False
+/works/OL21199522W,Keras to Kubernetes,2019.0,4,1,False
+/works/OL20709638W,"Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow",2019.0,4,1,False
+/works/OL16935604W,Advances in minimum description length,2005.0,4,2,True
+/works/OL19723604W,Machine learning,2016.0,4,1,True
+/works/OL20914440W,Mathematics for Machine Learning,2019.0,4,3,False
+/works/OL20696311W,Iterative Learning Control for Multi-agent Systems Coordination,2017.0,4,4,False
+/works/OL12350330W,Networks of learning automata,2003.0,4,3,False
+/works/OL15468337W,Design and control of intelligent robotic systems,2009.0,4,1,False
+/works/OL10057855W,Logical and Relational Learning,2008.0,4,1,False
+/works/OL25343784W,Data Science Projects with Python,2019.0,4,1,False
+/works/OL19667740W,Python machine learning,2015.0,4,1,True
+/works/OL19545794W,Python Machine Learning Cookbook,2016.0,4,1,True
+/works/OL17559799W,Natural Language Annotation for Machine Learning,2012.0,4,1,False
+/works/OL26509426W,Handbook of Research on Emerging Trends and Applications of Machine Learning,2019.0,4,3,False
+/works/OL12368499W,Support vector machines for antenna array processing and electromagnetics,2006.0,4,3,False
+/works/OL25326492W,Fundamentals of Data Science,2021.0,4,3,False
+/works/OL24443687W,Physics of Data Science and Machine Learning,2021.0,4,1,False
+/works/OL16699673W,Reinforcement learning and approximate dynamic programming for feedback control,2012.0,4,2,False
+/works/OL17424919W,Qualitative Spatial Abstraction In Reinforcement Learning,2010.0,4,1,False
+/works/OL19276695W,Immunological bioinformatics,2005.0,4,1,True
+/works/OL16921374W,Nonnegative matrix and tensor factorizations,2009.0,4,1,False
+/works/OL18628739W,Adaptive and natural computing algorithms,2005.0,4,5,False
+/works/OL17975532W,Concept formation,1991.0,4,5,True
+/works/OL21420753W,Learning from Data,2006.0,4,2,False
+/works/OL21637718W,Machine Learning for Future Wireless Communications,2019.0,4,1,False
+/works/OL27399362W,Handbook of Research on Deep Learning Innovations and Trends,2019.0,4,3,False
+/works/OL20524353W,Neural Networks and Deep Learning,2018.0,4,1,False
+/works/OL20317587W,Intelligence Emerging,2015.0,4,1,False
+/works/OL8856049W,Foundations of Genetic Algorithms 1991 (FOGA 1),1991.0,3,1,True
+/works/OL9205476W,Strength or Accuracy,2003.0,3,1,False
+/works/OL9189254W,Machine Learning 1997 International Conference,1997.0,3,1,False
+/works/OL8701520W,Machine learning,2003.0,3,1,True
+/works/OL8058894W,Geometric Computing for Perception Action Systems,2001.0,3,1,False
+/works/OL2719362W,Machine learning and image interpretation,1997.0,3,1,True
+/works/OL28310933W,Ubiquitous Machine Learning and Its Applications,2017.0,3,2,False
+/works/OL27396649W,Reasoning with Probabilistic and Deterministic Graphical Models,2019.0,3,4,False
+/works/OL27370136W,Dictionary Learning in Visual Computing,2015.0,3,2,False
+/works/OL27394220W,Electrocardiogram Signal Classification and Machine Learning,2018.0,3,1,False
+/works/OL27399509W,Learning and Decision-Making from Rank Data,2019.0,3,4,False
+/works/OL27329483W,Recognizing Textual Entailment,2013.0,3,4,False
+/works/OL26588951W,Handbook of Research on Deep Learning-Based Image Analysis under Constrained and Unconstrained Environments,2020.0,3,3,False
+/works/OL4790792W,International Conference on Machine Learning 1998,1998.0,3,1,True
+/works/OL6131816W,Lernfähige Klassifizierungssysteme,1981.0,3,1,False
+/works/OL7249138W,Computational intelligence and feature selection,2008.0,3,1,False
+/works/OL25161630W,"Regularization, Optimization, Kernels, and Support Vector Machines",2014.0,3,3,False
+/works/OL25182701W,Deterministic and Non-Deterministic Mechanisms,2015.0,3,1,False
+/works/OL25709805W,Dynamic Fuzzy Machine Learning,2017.0,3,3,False
+/works/OL25690092W,Learning and Intelligent Optimization,2014.0,3,4,False
+/works/OL25326587W,Text As Data,2021.0,3,3,False
+/works/OL25327390W,Learning Deep Learning,2021.0,3,1,False
+/works/OL25694011W,Machine Learning and Data Mining Approaches to Climate Science,2015.0,3,4,False
+/works/OL25170637W,Machine Learning,2017.0,3,1,False
+/works/OL22705159W,Advanced Machine Learning Technologies and Applications,2014.0,3,3,False
+/works/OL22535826W,Machine Learning with Python for Everyone,2018.0,3,1,False
+/works/OL23582925W,Document image analysis,1994.0,3,3,False
+/works/OL25022654W,Machine Learning for Financial Engineering,2012.0,3,3,True
+/works/OL26771365W,AI-Powered Commerce,2021.0,3,2,False
+/works/OL12371227W,Tensor voting,2006.0,3,1,False
+/works/OL12373665W,Adaptive and natural computing algorithms,2007.0,3,1,False
+/works/OL36682148W,Frontiers of Machine Learning,2018.0,3,2,False
+/works/OL36041712W,Organisation and Governance Using Algorithms,2023.0,3,1,False
+/works/OL13843784W,2007 IEEE Symposium on Approximate Dynamic Programming and Reinforcement Learning,2007.0,3,1,False
+/works/OL15594244W,Pattern classification using ensemble methods,2009.0,3,1,False
+/works/OL15997022W,Dataset shift in machine learning,2008.0,3,1,False
+/works/OL16112884W,Non-standard parameter adaptation for exploratory data analysis,2009.0,3,1,False
+/works/OL16697393W,Learning in non-stationary environments,2012.0,3,2,False
+/works/OL16642523W,Classification and learning using genetic algorithms,2007.0,3,2,False
+/works/OL16998427W,Support vector machine in chemistry,2004.0,3,3,False
+/works/OL16930311W,Predicting structured data,2007.0,3,4,False
+/works/OL16947285W,Machine Learning in Medical Imaging,2011.0,3,1,False
+/works/OL16942492W,Combinatorial Machine Learning,2011.0,3,1,False
+/works/OL16943413W,Foundations of Large-Scale Multimedia Information Management and Retrieval,2011.0,3,1,False
+/works/OL16956687W,"Evolutionary Computation, Machine Learning and Data Mining in Bioinformatics",2009.0,3,1,False
+/works/OL16943664W,Ensembles in Machine Learning Applications,2011.0,3,1,False
+/works/OL16925064W,Machine Learning in Cyber Trust,2009.0,3,1,False
+/works/OL42394397W,AI-Powered Scholar,2024.0,3,1,False
+/works/OL3274474W,Bayesian learning for neural networks,1995.0,3,1,False
+/works/OL21208806W,Deep Learning,2019.0,3,1,False
+/works/OL21633999W,Lie Group Machine Learning,2018.0,3,1,False
+/works/OL21633484W,Fintech,2018.0,3,2,False
+/works/OL21162343W,AI for Marketing and Product Innovation,2018.0,3,3,False
+/works/OL21162496W,Design of Experiments for Reinforcement Learning,2014.0,3,1,False
+/works/OL21032869W,Introduction to Pattern Recognition and Machine Learning,2015.0,3,2,False
+/works/OL21074669W,Quantum Machine Learning,2014.0,3,1,True
+/works/OL2248893W,Introduction to machine learning,1988.0,3,1,True
+/works/OL18804422W,Multi-objective machine learning,2006.0,3,1,False
+/works/OL18540386W,Genetic algorithms and evolution strategy in engineering and computer science,1998.0,3,4,True
+/works/OL13763192W,Design and analysis of learning classifier systems,2008.0,3,1,False
+/works/OL21423692W,Kernel Methods for Remote Sensing Data Analysis,2009.0,3,2,False
+/works/OL21571337W,Machine Learning in Python,2015.0,3,1,False
+/works/OL21616980W,Machine Learning,2018.0,3,1,False
+/works/OL21853195W,Data Science,2018.0,3,2,False
+/works/OL22068154W,Empirical Approach to Machine Learning,2018.0,3,2,False
+/works/OL22084193W,Human Activity Recognition and Prediction,2015.0,3,1,True
+/works/OL21191736W,Deep Learning for Dummies,2019.0,3,2,False
+/works/OL23501349W,Nonparametric Bayesian Learning for Collaborative Robot Multimodal Introspection,2020.0,3,1,False
+/works/OL23499104W,Multiple-Aspect Analysis of Semantic Trajectories,2020.0,3,1,False
+/works/OL19859226W,Introduction to semi-supervised learning,2008.0,3,2,False
+/works/OL19898883W,Recent Advances in Reinforcement Learning,2012.0,3,1,False
+/works/OL4437684W,ICML'99,1999.0,3,1,False
+/works/OL4505543W,Machine Learning,1986.0,3,1,False
+/works/OL4780988W,Mind bugs,1990.0,3,1,True
+/works/OL19561846W,Evolvable machines,2004.0,3,2,False
+/works/OL19545788W,Machine Learning in Java,2016.0,3,1,False
+/works/OL19420941W,Machine learning,1986.0,3,3,True
+/works/OL19836315W,Computational Models of Learning,1987.0,3,1,False
+/works/OL19908816W,Unsupervised Process Monitoring and Fault Diagnosis with Machine Learning Methods,2013.0,3,1,False
+/works/OL1980104W,Into the heart of the mind,1984.0,3,1,True
+/works/OL19843546W,Discovery Science,2012.0,3,1,False
+/works/OL19883865W,"Leveraging Applications of Formal Methods, Verification, and Validation",2012.0,3,1,False
+/works/OL19888486W,Mobile Context Awareness,2012.0,3,1,False
+/works/OL19541891W,Hands-On Unsupervised Learning Using Python: How to Build Applied Machine Learning Solutions from Unlabeled Data,2019.0,3,1,False
+/works/OL19833384W,Case-Based Learning,1993.0,3,1,False
+/works/OL19899666W,Research and Development in Intelligent Systems XXIX,2012.0,3,1,False
+/works/OL19298515W,Machine intelligence,1995.0,3,3,False
+/works/OL20228543W,Cloud Computing for Machine Learning and Cognitive Applications,2017.0,3,1,False
+/works/OL18258247W,Machine learning,1993.0,3,3,True
+/works/OL17832616W,Large-scale kernel machines,2007.0,3,2,False
+/works/OL18348089W,Anticipatory behavior in adaptive learning systems,2003.0,3,3,False
+/works/OL18332472W,Lazy learning,1997.0,3,1,False
+/works/OL18208238W,Views into the Chinese room,2002.0,3,1,False
+/works/OL17510057W,Machine Learning And Knowledge Discovery In Databases,2011.0,3,1,False
+/works/OL17585974W,Multidimensional Particle Swarm Optimization For Machine Learning And Pattern Recognition,2013.0,3,1,False
+/works/OL17564329W,Scientific Data Mining and Knowledge Discovery,2009.0,3,1,False
+/works/OL17530520W,Learning Classifier Systems In Data Mining,2008.0,3,1,False
+/works/OL20895453W,Foundations of Rule Learning,2012.0,3,3,False
+/works/OL20828900W,Computational Analysis of Sound Scenes and Events,2017.0,3,3,False
+/works/OL20843099W,Learning and Intelligent Optimization,2016.0,3,3,False
+/works/OL20844550W,Wearable and Wireless Systems for Healthcare I,2017.0,3,2,False
+/works/OL20887018W,Extreme Learning Machines 2013,2014.0,3,4,False
+/works/OL20890673W,Multiple Instance Learning,2016.0,3,7,False
+/works/OL20835843W,Discovery Science,2016.0,3,4,False
+/works/OL20836425W,Proceedings of ELM-2015 Volume 1,2015.0,3,4,False
+/works/OL20804274W,Algorithmic Advances in Riemannian Geometry and Applications,2016.0,3,2,False
+/works/OL20805561W,Instance-Specific Algorithm Configuration,2014.0,3,1,False
+/works/OL20597326W,Source Separation and Machine Learning,2018.0,3,1,False
+/works/OL20741857W,"Abstract State Machines, Alloy, B, TLA, VDM, and Z",2014.0,3,2,False
+/works/OL20840240W,Machine Learning and Knowledge Discovery in Databases,2017.0,3,5,False
+/works/OL20821809W,Machine Learning for Text,2018.0,3,1,False
+/works/OL20666114W,Machine Learning in Complex Networks,2016.0,3,2,True
+/works/OL20717910W,TEXPLORE,2013.0,3,1,False
+/works/OL20718280W,Detection and Identification of Rare Audio-visual Cues,2011.0,3,3,False
+/works/OL20731030W,Perspectives in Shape Analysis,2016.0,3,4,False
+/works/OL20695554W,"Machine Learning, Optimization, and Big Data",2016.0,3,4,False
+/works/OL20733107W,Measures of Complexity,2015.0,3,3,False
+/works/OL20714568W,Pathological Brain Detection,2018.0,3,4,False
+/works/OL20711830W,Group Processes,2017.0,3,2,False
+/works/OL20764679W,Growing Adaptive Machines,2014.0,3,3,False
+/works/OL20695083W,Machine Learning Techniques for Gait Biometric Recognition,2016.0,3,3,False
+/works/OL20520459W,Adversarial Machine Learning,2017.0,3,4,False
+/works/OL20679743W,Machine Learning in Radiation Oncology,2015.0,3,3,False
+/works/OL20514811W,Machine Learning and Cognitive Science Applications in Cyber Security,2019.0,3,1,False
+/works/OL20558073W,Machine Learning and Human Intelligence,2018.0,3,1,False
+/works/OL20789699W,Identifying Product and Process State Drivers in Manufacturing Systems Using Supervised Machine Learning,2015.0,3,1,False
+/works/OL20769595W,Machine Learning and Interpretation in Neuroimaging,2012.0,3,4,False
+/works/OL20783813W,Big Data Analysis,2015.0,3,2,True
+/works/OL20808701W,Machine Learning,2018.0,3,2,False
+/works/OL20709008W,Learning with Partially Labeled and Interdependent Data,2015.0,3,2,False
+/works/OL20719189W,Algorithmic Learning Theory,2013.0,3,3,False
+/works/OL20850165W,Machine Learning with R,2017.0,3,1,False
+/works/OL20898606W,Rule Based Systems for Big Data,2015.0,3,3,True
+/works/OL16703378W,Machine learning in action,2012.0,3,1,True
+/works/OL19389688W,"Machine learning, meta-reasoning, and logics",1989.0,3,2,False
+/works/OL26198197W,Mastering machine learning with R,2015.0,3,1,True
+/works/OL3943356W,Algorithmic learning theory,1993.0,3,5,False
+/works/OL20794000W,Machine Learning For Absolute Beginners,2017.0,3,1,False
+/works/OL19451178W,Advances in kernel methods,1998.0,3,1,False
+/works/OL16971076W,Machine learning applications in software engineering,2005.0,3,2,True
+/works/OL4634950W,On Being a Machine,1988.0,3,1,True
+/works/OL15173103W,"Prediction, Learning, and Games",2006.0,3,1,False
+/works/OL20666330W,Artificial Intelligence,2019.0,3,1,False
+/works/OL21054009W,Concise Introduction to Models and Methods for Automated Planning,2013.0,3,2,False
+/works/OL4310267W,Generating abstraction hierarchies,1993.0,3,1,False
+/works/OL8325677W,"Information Theory, Inference & Learning Algorithms",2003.0,3,1,False
+/works/OL16994960W,Machine Learning for Vision-Based Motion Analysis,2011.0,3,1,False
+/works/OL5136720W,On machine intelligence,1974.0,3,1,True
+/works/OL12342539W,Grammatical inference,1996.0,3,1,False
+/works/OL1855353W,Graphical models for machine learning and digital communication,1998.0,3,1,False
+/works/OL28009928W,Big Data and Machine Learning,2018.0,3,1,True
+/works/OL19857188W,Inductive Logic Programming,2013.0,3,1,False
+/works/OL19124220W,Genetic programming IV,2003.0,3,6,True
+/works/OL17493849W,Data Mining And Machine Learning In Cybersecurity,2011.0,3,1,False
+/works/OL21192407W,Python Machine Learning,2019.0,3,1,False
+/works/OL24426815W,Foundational Python for Data Science,2000.0,3,1,False
+/works/OL16966586W,Linguistic structure prediction,2011.0,3,1,True
+/works/OL28007973W,Phrase Mining from Massive Text and Its Applications,2017.0,3,3,False
+/works/OL21654311W,The Hundred-Page Machine Learning Book,2019.0,3,1,True
+/works/OL3796192W,Primer of Applied Regression & Analysis of Variance,1990.0,3,3,True
+/works/OL25624838W,Simulated Evolution and Learning,2014.0,3,5,False
+/works/OL18638696W,Kernel adaptive filtering,2010.0,3,1,False
+/works/OL11345912W,1995 Science Information Management and Data Compression Workshop,1995.0,3,1,False
+/works/OL19495085W,Learning in humans and machines,1995.0,3,2,True
+/works/OL28321457W,Web Data Mining and the Development of Knowledge-Based Decision Support Systems,2016.0,3,1,False
+/works/OL19537789W,Knowledge acquisition and machine learning,1993.0,3,4,False
+/works/OL17585267W,Sample Efficient Multiagent Learning In The Presence Of Markovian Agents,2013.0,3,1,False
+/works/OL25752523W,Deep Learning for the Life Sciences,2019.0,3,4,False
+/works/OL16984638W,Reinforcement Learning for Adaptive Dialogue Systems,2011.0,3,1,False
+/works/OL19814482W,Multiple Classifier Systems,2005.0,3,3,False
+/works/OL12376229W,Neural networks and computing,2007.0,3,3,True
+/works/OL20665526W,Artificial Neural Networks and Machine Learning – ICANN 2018,2018.0,3,5,False
+/works/OL16933609W,Trends in neural computation,2006.0,3,1,False
+/works/OL19904994W,Supervised Sequence Labelling with Recurrent Neural Networks,2012.0,3,1,False
+/works/OL19889591W,Multiple Classifier Systems,2013.0,3,1,False
+/works/OL16166822W,Fusion methods for unsupervised learning ensembles,2010.0,3,1,False
+/works/OL20897056W,Data Analytics for Traditional Chinese Medicine Research,2014.0,3,2,False
+/works/OL12711401W,Exploration of visual data,2003.0,3,4,True
+/works/OL8856023W,Machine Learning Proceedings 1993,1993.0,2,1,True
+/works/OL8856050W,Foundations of Genetic Algorithms 1993 (FOGA 2),1993.0,2,1,True
+/works/OL9620651W,Applications of Artificial Intelligence 1993: Knowledge-Based Systems in Aerospace and Industry,1993.0,2,1,True
+/works/OL8362418W,Advances in Artificial Intelligence,2000.0,2,1,True
+/works/OL8362466W,Rule-Based Evolutionary Online Learning Systems,2005.0,2,1,False
+/works/OL8057789W,"Algorithmic Learning Theory II,",1992.0,2,1,False
+/works/OL7943732W,Data Analytics,2009.0,2,1,False
+/works/OL26523296W,Blockchain and Machine Learning for e-Healthcare Systems,2020.0,2,4,False
+/works/OL27034722W,Legibility in the Age of Signs and Machines,2018.0,2,4,False
+/works/OL2696548W,Learning Bayesian networks,2003.0,2,1,False
+/works/OL28336508W,TensorFlow Machine Learning Projects,2018.0,2,3,False
+/works/OL28328878W,Hands-On Unsupervised Learning with Python,2019.0,2,1,False
+/works/OL28339075W,Hands-On Deep Learning with Apache Spark,2019.0,2,1,False
+/works/OL28339085W,Apache Spark Quick Start Guide,2019.0,2,2,False
+/works/OL28619879W,Microsoft Azure Machine Learning,2015.0,2,1,False
+/works/OL28619958W,Apache Mahout Clustering Designs,2015.0,2,1,False
+/works/OL28620011W,R Machine Learning by Example,2016.0,2,2,False
+/works/OL28618446W,Learning Apache Mahout,2015.0,2,1,False
+/works/OL28618713W,R Machine Learning Essentials,2014.0,2,1,False
+/works/OL28618896W,F# for Machine Learning Essentials,2016.0,2,1,False
+/works/OL2896992W,The use of knowledge in analogy and induction,1989.0,2,1,True
+/works/OL2962714W,Algorithmic learning theory,1995.0,2,1,False
+/works/OL28331582W,Hands-On Data Science for Marketing,2019.0,2,1,False
+/works/OL28323321W,Artificial Intelligence and Machine Learning Fundamentals,2018.0,2,1,False
+/works/OL28331439W,Ensemble Machine Learning Cookbook,2019.0,2,2,False
+/works/OL28318128W,Generalized Low Rank Models,2016.0,2,4,False
+/works/OL28316219W,Tutorial on Thompson Sampling,2018.0,2,5,False
+/works/OL28316230W,Brief Introduction to Machine Learning for Engineers,2018.0,2,1,False
+/works/OL2655700W,"Machine learning, ECML-97",1997.0,2,1,False
+/works/OL2722576W,Algorithmic learning theory,1997.0,2,1,False
+/works/OL27326087W,Advances in Learning Classifier Systems,2003.0,2,3,False
+/works/OL27397001W,Optimized Genetic Programming Applications,2018.0,2,2,False
+/works/OL27381135W,Machine Intelligence and Signal Processing,2015.0,2,4,False
+/works/OL27350366W,Applications of Supervised and Unsupervised Ensemble Methods,2009.0,2,1,False
+/works/OL27351602W,Case-Based Reasoning,2013.0,2,1,False
+/works/OL27686502W,Learning scikit-learn,2013.0,2,2,False
+/works/OL27686592W,Learning Apache Mahout Classification,2015.0,2,1,False
+/works/OL27686593W,Apache Mahout Essentials,2015.0,2,1,False
+/works/OL27686659W,MASTERING MACHINE LEARNING WITH SCIKIT-LEARN,2014.0,2,1,False
+/works/OL27686740W,Practical Machine Learning,2016.0,2,1,False
+/works/OL27686877W,Apache Mahout Cookbook,2013.0,2,1,True
+/works/OL27686962W,KNIME Essentials,2013.0,2,1,False
+/works/OL27788460W,Decision Forests,2011.0,2,3,False
+/works/OL27391933W,Deep Learning Innovations and Their Convergence with Big Data,2017.0,2,3,False
+/works/OL27391946W,Machine Learning Techniques for Improved Business Analytics,2018.0,2,1,False
+/works/OL2731527W,Machine learning for multimedia content analysis,2007.0,2,2,False
+/works/OL2732915W,The Informational Complexity of Learning,1997.0,2,1,False
+/works/OL27082205W,Mastering Machine Learning Algorithms,2020.0,2,1,False
+/works/OL2710034W,Computation and Intelligence,1995.0,2,1,True
+/works/OL3124496W,Fuzzy rule-based expert systems and genetic machine learning,1995.0,2,1,True
+/works/OL5895180W,Support Vector Machines,2005.0,2,1,False
+/works/OL4959594W,"Evolution, games, and learning",1986.0,2,4,False
+/works/OL4801467W,Machine learning of natural language,1989.0,2,1,True
+/works/OL7315873W,Neurocontrol,1992.0,2,3,False
+/works/OL669773W,Abductive reasoning and learning,2000.0,2,1,False
+/works/OL4973624W,Logic for learning,2003.0,2,1,True
+/works/OL4644241W,Artificial intelligence and intelligent systems,1989.0,2,1,True
+/works/OL25234590W,Machine Learning and Data Science in the Oil and Gas Industry,2021.0,2,1,False
+/works/OL25237060W,Applied Unsupervised Learning with R,2019.0,2,2,False
+/works/OL25237425W,Applied Supervised Learning with R,2019.0,2,2,False
+/works/OL25250968W,Hands-On Machine Learning with C++,2020.0,2,1,False
+/works/OL25239547W,Keras Deep Learning Cookbook,2018.0,2,2,False
+/works/OL25239684W,Go Machine Learning Projects,2018.0,2,1,False
+/works/OL25240457W,Machine Learning with Scala Quick Start Guide,2019.0,2,1,False
+/works/OL25230396W,Machine Learning with R Quick Start Guide,2019.0,2,1,False
+/works/OL2527475W,An introduction to Bayesian networks,1996.0,2,1,False
+/works/OL25223242W,Hands-On Computer Vision with TensorFlow 2,2019.0,2,2,False
+/works/OL24775549W,Hands-On Machine Learning for Cybersecurity,2018.0,2,2,False
+/works/OL24773301W,Hands-On Machine Learning for Algorithmic Trading,2018.0,2,1,False
+/works/OL25752300W,Model-Based Machine Learning,2021.0,2,1,False
+/works/OL25753231W,Hands-On Deep Learning with Go,2019.0,2,2,False
+/works/OL25880161W,Unsupervised Learning with R,2015.0,2,1,False
+/works/OL25227112W,Mastering Machine Learning on AWS,2019.0,2,2,False
+/works/OL25227193W,Machine Learning for Finance,2019.0,2,1,False
+/works/OL25227206W,Machine Learning with Go Quick Start Guide,2019.0,2,2,False
+/works/OL25691313W,"Leveraging Applications of Formal Methods, Verification and Validation. Technologies for Mastering Change",2014.0,2,2,False
+/works/OL25691318W,"Leveraging Applications of Formal Methods, Verification and Validation. Specialized Techniques and Applications",2014.0,2,2,False
+/works/OL25720656W,Big Data Analytics for Cyber-Physical Systems,2019.0,2,3,False
+/works/OL25756645W,Hands-On Ensemble Learning with Python,2019.0,2,2,False
+/works/OL25702301W,Conformal and Probabilistic Prediction with Applications,2016.0,2,4,False
+/works/OL25242642W,Machine Learning with Scikit-Learn Quick Start Guide,2018.0,2,1,False
+/works/OL25243321W,Mastering OpenCV 4 with Python,2019.0,2,1,False
+/works/OL25243507W,Cognitive Computing with IBM Watson,2019.0,2,2,False
+/works/OL26332660W,Traffic Information and Control,2020.0,2,2,False
+/works/OL25752031W,Developing Managerial Proficiency,2019.0,2,1,False
+/works/OL25752040W,Hands-On Artificial Intelligence for Cybersecurity,2019.0,2,1,False
+/works/OL25752069W,What's New in TensorFlow 2. 0,2019.0,2,3,False
+/works/OL25712693W,Machine Learning for Big Data Analysis,2018.0,2,4,False
+/works/OL25695004W,Learning and Intelligent Optimization,2015.0,2,3,False
+/works/OL25697367W,AI*IA 2015 Advances in Artificial Intelligence,2015.0,2,3,False
+/works/OL25787317W,Flexible and Cognitive Radio Access Technologies for 5G and Beyond,2020.0,2,2,False
+/works/OL25620888W,Machine Learning in Medicine - Cookbook,2014.0,2,2,False
+/works/OL25122451W,Handbook of Relational Learning,2009.0,2,2,False
+/works/OL25204571W,Machine Learning in R,2019.0,2,1,False
+/works/OL23209520W,Applications of learning & planning methods,1991.0,2,1,False
+/works/OL26740754W,"Learning, Networks and Statistics",1997.0,2,3,True
+/works/OL26742254W,Machine Learning in Medicine - Cookbook Three,2014.0,2,2,False
+/works/OL26586144W,Deep Neural Network Design for Radar Applications,2021.0,2,1,False
+/works/OL26743201W,Boosted Statistical Relational Learners,2015.0,2,4,False
+/works/OL11991847W,Cooperative buildings,1999.0,2,1,False
+/works/OL11959985W,Machine learning for multimodal interaction,2007.0,2,1,False
+/works/OL10620115W,Learning by understanding analogies,1985.0,2,1,False
+/works/OL13412510W,"Proceedings, the 11th Conference on Artificial Intelligence for Applications",1995.0,2,1,True
+/works/OL13333047W,EWSL88,1988.0,2,1,False
+/works/OL13212096W,The Fourth Conference on Artificial Intelligence Applications,1988.0,2,1,True
+/works/OL13218051W,Proceedings of the Twelfth Annual Conference on Computational Learning Theory,1999.0,2,1,False
+/works/OL13502785W,Progress in machine learning,1987.0,2,1,False
+/works/OL13230250W,Proceedings of the 1993 Connectionist Models Summer School,1993.0,2,1,False
+/works/OL11163975W,Myths and legends in learning classification rules,1990.0,2,1,False
+/works/OL11061642W,The Second Conference on Artificial Intelligence Applications,1985.0,2,1,False
+/works/OL11671630W,Planning and scheduling research at  NASA Ames Research Center,1991.0,2,1,False
+/works/OL11444628W,Expert-gate algorithm,1992.0,2,1,False
+/works/OL12235418W,"Data analysis, learning symbolic and numeric knowledge",1989.0,2,1,True
+/works/OL12090313W,Artificial intelligence research and development,2006.0,2,1,False
+/works/OL12349422W,Learning theory and Kernel machines,2003.0,2,1,False
+/works/OL12341656W,Advances in learning classifier systems,2001.0,2,1,False
+/works/OL13644324W,Support vector machines,2008.0,2,1,False
+/works/OL13517839W,Learning classifier systems,2003.0,2,1,False
+/works/OL13631679W,The cross entropy method,2004.0,2,3,False
+/works/OL3484020W,Learning automata,1994.0,2,1,False
+/works/OL3465696W,Machine Learning and Statistics,1996.0,2,1,False
+/works/OL3479973W,The computational complexity of machine learning,1989.0,2,1,True
+/works/OL35715436W,Deep Learning-Based Forward Modeling and Inversion Techniques for Computational Physics Problems,2023.0,2,2,False
+/works/OL3460920W,mGA1.0,1990.0,2,1,False
+/works/OL35711737W,"HBR's 10 Must Reads on AI (with Bonus Article How to Win with Machine Learning by Ajay Agrawal, Joshua Gans, and Avi Goldfarb)",2023.0,2,5,False
+/works/OL35720760W,Practical Data Mining Techniques and Applications,2023.0,2,4,False
+/works/OL3791204W,CALISCE '91,1991.0,2,1,False
+/works/OL3670574W,AI '93,1993.0,2,1,False
+/works/OL36446089W,Kernels for Structured Data,2008.0,2,1,False
+/works/OL36141313W,Machine Learning Algorithms in Depth,2023.0,2,1,False
+/works/OL11566938W,Instructable autonomous agents,1994.0,2,1,False
+/works/OL11446045W,A study of distance-based machine learning algorithms,1994.0,2,1,False
+/works/OL15529972W,Learning and inference in computational systems biology,2010.0,2,1,False
+/works/OL16030559W,Truth from trash,2000.0,2,1,True
+/works/OL16118263W,Machine interpretation of patterns,2010.0,2,1,False
+/works/OL16557450W,Probability for statistics and machine learning,2011.0,2,1,False
+/works/OL16517833W,Encyclopedia of machine learning,2008.0,2,1,False
+/works/OL16506214W,Demand-driven associative classification,2011.0,2,1,False
+/works/OL1311227W,The mathematical foundations of learning machines,1990.0,2,1,False
+/works/OL13847336W,Learning classifier systems,2008.0,2,1,False
+/works/OL13847607W,Kernels for structured data,2008.0,2,1,False
+/works/OL16968636W,Machine learning techniques for multimedia,2008.0,2,2,False
+/works/OL16985368W,Machine learning approaches to bioinformatics,2010.0,2,1,False
+/works/OL16962670W,Advances in Machine Learning I,2010.0,2,1,False
+/works/OL17001265W,Turing's World 3.0 for the Macintosh,1993.0,2,1,True
+/works/OL16921378W,"Induction, Algorithmic Learning Theory, and Philosophy",2007.0,2,1,False
+/works/OL16930780W,Advances in machine learning and cybernetics,2006.0,2,3,False
+/works/OL16931086W,Machine Learning: ECML 2005,2005.0,2,3,False
+/works/OL16934004W,Learning theory,2006.0,2,1,False
+/works/OL16942179W,Learning and Intelligent Optimization,2009.0,2,1,False
+/works/OL16943663W,Tuning Metaheuristics,2009.0,2,1,False
+/works/OL16944039W,Foundations of learning classifier systems,2005.0,2,1,False
+/works/OL16938762W,Algorithmic Learning Theory,2007.0,2,1,False
+/works/OL16934267W,Algorithmic learning theory,2000.0,2,1,False
+/works/OL16940090W,Modeling Intention in Email,2011.0,2,1,False
+/works/OL16941088W,Kernel-based Data Fusion for Machine Learning,2011.0,2,1,False
+/works/OL16959554W,Least squares support vector machines,2002.0,2,0,False
+/works/OL16994978W,Machine Learning in Document Analysis and Recognition,2008.0,2,1,False
+/works/OL40474105W,Machine Learning Techniques for Improved Business Analytics,2018.0,2,1,False
+/works/OL4077409W,AISB91,1991.0,2,1,False
+/works/OL42398516W,Learning to Flourish in the Age of AI,2024.0,2,1,False
+/works/OL42411552W,Mastering MLOps Architecture : from Code to Deployment,2023.0,2,1,False
+/works/OL42411561W,Machine Learning in Production,2023.0,2,1,False
+/works/OL42407748W,Databricks Lakehouse Platform Cookbook,2023.0,2,1,False
+/works/OL3344313W,Algorithmic learning theory,1996.0,2,1,False
+/works/OL3291245W,PRICAI '96,1996.0,2,1,False
+/works/OL31207092W,Building a Recommendation Engine with Scala,2016.0,2,1,False
+/works/OL3068239W,"Artificial intelligence, AI'94",1994.0,2,4,False
+/works/OL3071206W,Proceedings of the seventh annual ACM Conference on Computational  Learning Theory,1994.0,2,1,False
+/works/OL3071205W,Proceedings of the Sixth Annual ACM Conference on Computational Learning Theory,1993.0,2,1,False
+/works/OL2912518W,Machine learning,1995.0,2,1,False
+/works/OL3243122W,Adaption and learning in multi-agent systems,1996.0,2,1,True
+/works/OL3235399W,A compendium of machine learning,1995.0,2,2,True
+/works/OL21366084W,Distributed Optimization and Statistical Learning Via the Alternating Direction Method of Multipliers,2010.0,2,5,False
+/works/OL21337286W,GANs in Action,2019.0,2,2,False
+/works/OL20855261W,Granular Computing Based Machine Learning,2017.0,2,2,False
+/works/OL20871710W,Visual Quality Assessment by Machine Learning,2015.0,2,3,False
+/works/OL21433507W,Machine Learning in Bioinformatics,2008.0,2,2,False
+/works/OL21695580W,AI for Emerging Verticals,2020.0,2,2,False
+/works/OL21631653W,Semi-Supervised Learning,2018.0,2,2,False
+/works/OL21205480W,EEG-Based Experiment Design for Major Depressive Disorder,2019.0,2,2,False
+/works/OL21228194W,Machine Learning for Microbial Phenotype Prediction,2016.0,2,1,False
+/works/OL21186111W,Machine Learning Techniques for Space Weather,2018.0,2,3,False
+/works/OL21133669W,Machine Learning and Medical Imaging,2016.0,2,3,False
+/works/OL21177201W,Predictive Analytics with Microsoft Azure Machine Learning 2nd Edition,2015.0,2,3,False
+/works/OL22810506W,Explainable and Interpretable Models in Computer Vision and Machine Learning,2018.0,2,7,False
+/works/OL22837505W,Classification in BioApps,2017.0,2,3,False
+/works/OL22431133W,Introduction to Algorithms for Data Mining and Machine Learning,2019.0,2,1,False
+/works/OL18353932W,Machine learning and knowledge discovery in databases,2008.0,2,2,False
+/works/OL18572254W,Machine learning and its applications,2001.0,2,2,False
+/works/OL1851760W,Machine learning,1994.0,2,2,False
+/works/OL18446106W,Machine learning and data mining,1998.0,2,2,True
+/works/OL18589671W,Advances in computation and intelligence,2008.0,2,1,False
+/works/OL19007158W,Machine learning,1983.0,2,4,False
+/works/OL18729587W,Sequence learning,2001.0,2,2,False
+/works/OL18922450W,Change of representation and inductive bias,1990.0,2,1,True
+/works/OL18839407W,Modelling changes in understanding,1999.0,2,2,True
+/works/OL1859425W,Building intelligent agents,1998.0,2,1,False
+/works/OL18740943W,Advanced lectures on machine learning,2003.0,2,2,False
+/works/OL13539997W,The Second Conference on Artificial Intelligence Applications,1985.0,2,1,True
+/works/OL21547109W,Unsupervised Learning,2014.0,2,4,False
+/works/OL21366196W,Optimization with Sparsity-Inducing Penalties,2011.0,2,4,False
+/works/OL21652746W,Machine Learning for Signal Processing,2019.0,2,1,False
+/works/OL22135541W,Game-Theoretic Learning and Distributed Optimization in Memoryless Multi-Agent Systems,2017.0,2,1,False
+/works/OL20942127W,"Handbook of Financial Econometrics, Mathematics, Statistics, and Machine Learning",2020.0,2,2,False
+/works/OL21678826W,Artificial Intelligence,2019.0,2,1,False
+/works/OL21572234W,Soft Computing in Machine Learning,2014.0,2,3,False
+/works/OL22129034W,Data Analytics and Learning,2018.0,2,4,False
+/works/OL23498825W,Advances in Intelligent Data Analysis XVIII,2020.0,2,1,False
+/works/OL23499040W,Tensor Network Contractions,2020.0,2,1,False
+/works/OL19884958W,Machine learning,2012.0,2,1,False
+/works/OL19898882W,Recent advances in reinforcement learning,1996.0,2,1,False
+/works/OL4306601W,Artificial neural networks,1992.0,2,3,True
+/works/OL42393764W,Explainable Machine Learning for Geospatial Data Analysis,2024.0,2,1,False
+/works/OL44325799W,Hands-On Machine Learning with Scikit-Learn and PyTorch,2025.0,2,1,False
+/works/OL4932519W,Probabilistic inference,1986.0,2,1,False
+/works/OL19825517W,Algorithmic Learning Theory,2012.0,2,1,False
+/works/OL20125992W,Elements of Causal Inference,2017.0,2,3,False
+/works/OL20166957W,Machine Learning with PySpark,2018.0,2,1,False
+/works/OL19545468W,Real-World Machine Learning,2016.0,2,3,False
+/works/OL19545870W,Test-Driven Machine Learning,2015.0,2,1,False
+/works/OL19546026W,Unsupervised Learning Algorithms,2016.0,2,2,False
+/works/OL19546274W,Machine Learning Using R,2016.0,2,2,True
+/works/OL19427217W,Knowledge representation and organization in machine learning,1989.0,2,1,False
+/works/OL19547516W,Clojure for Machine Learning,2014.0,2,1,True
+/works/OL19547946W,Building Machine Learning Systems with Python,2013.0,2,2,False
+/works/OL19882492W,Learning and Intelligent Optimization,2012.0,2,1,False
+/works/OL19882548W,Learning to Learn,1997.0,2,1,False
+/works/OL19901891W,Shape Understanding System – Knowledge Implementation and Learning,2013.0,2,1,False
+/works/OL19846974W,Emerging Paradigms in Machine Learning,2013.0,2,1,False
+/works/OL19823966W,Advanced Machine Learning Technologies and Applications,2012.0,2,1,False
+/works/OL19824546W,Advances in machine learning applications in software engineering,2007.0,2,2,False
+/works/OL19455510W,Machine learning methods for planning,1993.0,2,1,True
+/works/OL19896668W,Privacy-Preserving Machine Learning for Speech Processing,2013.0,2,1,False
+/works/OL19546744W,Introduction to Statistical Machine Learning,2015.0,2,1,False
+/works/OL19547038W,Building Machine Learning Systems with Python - Second Edition,2015.0,2,2,False
+/works/OL19547303W,Thoughtful Machine Learning,2014.0,2,1,False
+/works/OL19171623W,Handbook of learning and approximate dynamic programming,2004.0,2,2,True
+/works/OL1923574W,Elements of machine learning,1995.0,2,1,True
+/works/OL19612987W,Deterministic and statistical methods in machine learning,2005.0,2,2,False
+/works/OL20153882W,Who's Afraid of AI?,2019.0,2,1,False
+/works/OL18231493W,Automata networks in computer science,1987.0,2,4,True
+/works/OL18155426W,Computational learning theory and natural learning systems,1994.0,2,1,True
+/works/OL17820289W,Knowledge discovery in databases,1991.0,2,2,True
+/works/OL17769042W,"Machine learning, neural and statistical classification",1994.0,2,1,True
+/works/OL18279918W,Rough sets and data mining,1996.0,2,2,False
+/works/OL18352865W,Machines that learn to play games,2001.0,2,1,False
+/works/OL18316424W,Learning to learn,1997.0,2,1,False
+/works/OL18385639W,Advances in computational intelligence and learning,2002.0,2,1,False
+/works/OL18385641W,Machine learning and data mining for computer security,2006.0,2,1,False
+/works/OL18358691W,Rule extraction from support vector machines,2008.0,2,1,False
+/works/OL17505635W,Cognitive Systems,2010.0,2,1,False
+/works/OL17434884W,Optimal Adaptive Control And Differential Games By Reinforcement Learning Principles,2012.0,2,1,False
+/works/OL17585225W,Data Analysis Machine Learning and Knowledge Discovery,2013.0,2,1,False
+/works/OL21063070W,Kernel Methods and Machine Learning,2014.0,2,1,False
+/works/OL20797947W,Knowledge Discovery Enhanced with Semantic and Social Information,2009.0,2,8,False
+/works/OL20867575W,Grammar-Based Feature Generation for Time-Series Prediction,2015.0,2,2,False
+/works/OL20816724W,Machine Learning Methods for Behaviour Analysis and Anomaly Detection in Video,2018.0,2,1,False
+/works/OL20915113W,Deep Learning for Biometrics,2017.0,2,2,False
+/works/OL21055645W,Machine Learning,2013.0,2,2,False
+/works/OL20810215W,Machine Learning for the Quantified Self,2017.0,2,2,False
+/works/OL20666716W,The NIPS '17 Competition,2018.0,2,2,False
+/works/OL20667165W,MATLAB Machine Learning Recipes,2019.0,2,2,False
+/works/OL20779209W,Machine Learning Control – Taming Nonlinear Dynamics and Turbulence,2016.0,2,3,False
+/works/OL20796131W,Clustering High--Dimensional Data,2015.0,2,3,False
+/works/OL20833953W,Materials Discovery and Design,2018.0,2,4,False
+/works/OL20834018W,Bankruptcy Prediction through Soft Computing based Deep Learning Technique,2017.0,2,2,False
+/works/OL20917590W,Deep Learning Applications for Cyber Security,2019.0,2,2,False
+/works/OL20811437W,Intelligence Science II,2018.0,2,3,False
+/works/OL20829323W,Information and Decision Sciences,2018.0,2,4,False
+/works/OL20797534W,Learning Deep Architectures for AI,2009.0,2,1,False
+/works/OL20858139W,Learning from Data Streams in Evolving Environments,2018.0,2,1,False
+/works/OL20830885W,Embedded Deep Learning,2018.0,2,3,False
+/works/OL21077335W,Conformal Prediction for Reliable Machine Learning,2014.0,2,3,False
+/works/OL20925065W,Machine Learning Techniques for Online Social Networks,2018.0,2,2,False
+/works/OL20597320W,Machine Learning in Bio-Signal Analysis and Diagnostic Imaging,2018.0,2,3,False
+/works/OL20559892W,Machine Learning for Mobile,2018.0,2,2,False
+/works/OL20560106W,Hands-On Machine Learning with Azure,2018.0,2,5,False
+/works/OL20560178W,Machine Learning with Apache Spark Quick Start Guide,2018.0,2,1,False
+/works/OL20510679W,Adaptive Critic Control with Robust Stabilization for Uncertain Nonlinear Systems,2018.0,2,2,False
+/works/OL20374975W,Imbalanced Learning,2013.0,2,2,False
+/works/OL20837149W,Intelligence Science I,2017.0,2,3,False
+/works/OL20665372W,Introduction to Learning Classifier Systems,2017.0,2,2,False
+/works/OL20787936W,Time-Series Prediction and Applications,2017.0,2,2,False
+/works/OL20732188W,Statistical Learning and Data Sciences,2015.0,2,3,False
+/works/OL20707920W,Machine Learning and Knowledge Discovery in Databases,2016.0,2,4,False
+/works/OL20673595W,Human Action Recognition with Depth Cameras,2014.0,2,3,False
+/works/OL20733885W,Proceedings of ELM-2015 Volume 2,2016.0,2,4,False
+/works/OL20808754W,Learning Systems,2018.0,2,3,False
+/works/OL20809452W,Introduction to Deep Learning,2018.0,2,1,False
+/works/OL20809771W,Network Data Analytics,2018.0,2,3,False
+/works/OL20809789W,Application of FPGA to Real‐Time Machine Learning,2018.0,2,1,False
+/works/OL20818551W,Applying Machine Learning for Automated Classification of Biomedical Data in Subject-Independent Settings,2018.0,2,1,False
+/works/OL20678477W,Empirical Inference,2013.0,2,3,False
+/works/OL20680948W,The Invisible Brand,2019.0,2,1,False
+/works/OL20781244W,Visual Saliency Computation,2014.0,2,2,False
+/works/OL20781585W,Machine Learning Meets Medical Imaging,2015.0,2,2,False
+/works/OL20773196W,Preference Learning,2010.0,2,2,False
+/works/OL20523768W,Visual Knowledge Discovery and Machine Learning,2018.0,2,1,False
+/works/OL20682217W,Supervised and Unsupervised Ensemble Methods and their Applications,2008.0,2,1,False
+/works/OL20687990W,Reverse Hypothesis Machine Learning,2017.0,2,1,False
+/works/OL20673188W,Machine Learning and Cybernetics,2014.0,2,4,False
+/works/OL20689355W,Efficient Learning Machines,2015.0,2,2,False
+/works/OL20741460W,Inductive Logic Programming,2014.0,2,3,False
+/works/OL20820220W,Intelligent Engineering Informatics,2018.0,2,4,False
+/works/OL20729951W,Nature-Inspired Computation and Machine Learning,2014.0,2,3,False
+/works/OL20747562W,Probabilistic Machine Learning for Civil Engineers,2020.0,2,1,False
+/works/OL20881128W,Advances in Machine Learning II,2009.0,2,3,False
+/works/OL20899622W,Learning from Data Streams in Dynamic Environments,2015.0,2,1,True
+/works/OL20899813W,Machine Learning for Multimedia Content Analysis,2007.0,2,2,False
+/works/OL20900253W,Automatic Design of Decision-Tree Induction Algorithms,2015.0,2,3,False
+/works/OL20852042W,Network Intrusion Detection using Deep Learning,2018.0,2,3,False
+/works/OL20852627W,Compact and Fast Machine Learning Accelerator for IoT Devices,2018.0,2,2,False
+/works/OL20870936W,"Leveraging Applications of Formal Methods, Verification and Validation : Foundational Techniques",2016.0,2,2,False
+/works/OL20523371W,On the Learnability of Physically Unclonable Functions,2018.0,2,1,False
+/works/OL20509367W,Machine Learning for Model Order Reduction,2018.0,2,1,False
+/works/OL4078929W,Machine learning--EWSL-91,1991.0,2,1,False
+/works/OL9316560W,Machine Learning and Uncertain Reasoning (Knowledge-Based Systems Ser.: Vol. 3),1990.0,2,1,True
+/works/OL8625962W,Connectionist Models and Their Implications,1988.0,2,2,True
+/works/OL19542018W,Deep Learning and the Game of Go,2019.0,2,2,True
+/works/OL19858788W,Intrinsically Motivated Learning in Natural and Artificial Systems,2013.0,2,1,False
+/works/OL9188681W,Super-Intelligent Machines,2002.0,2,1,True
+/works/OL19543558W,Mastering Predictive Analytics with R - Second Edition,2017.0,2,2,False
+/works/OL19546950W,Mastering .NET Machine Learning,2016.0,2,1,False
+/works/OL19546785W,Clojure for Data Science,2015.0,2,1,False
+/works/OL45608710W,Advanced Machine Learning,2024.0,2,3,False
+/works/OL16990629W,Computational learning theory,1999.0,2,2,False
+/works/OL16486660W,Mahout in action,2011.0,2,1,True
+/works/OL3465695W,Machine learning,1994.0,2,1,False
+/works/OL26768541W,Designing Machine Learning Systems,2022.0,2,1,False
+/works/OL28023461W,Machine Learning on Kubernetes,2022.0,2,2,False
+/works/OL64336W,Cognitive carpentry,1995.0,2,1,False
+/works/OL8895163W,Truth from Trash,2000.0,2,1,False
+/works/OL19493930W,Machine learning in computer vision,2005.0,2,1,True
+/works/OL5973529W,Dynamic vision,2000.0,2,1,True
+/works/OL3947301W,Thinking between the lines,1994.0,2,1,True
+/works/OL20732781W,Advances in Machine Learning and Data Analysis,2010.0,2,1,False
+/works/OL16945011W,Machine Learning and Systems Engineering,2011.0,2,1,False
+/works/OL19122481W,Learning sites,1999.0,2,2,True
+/works/OL26140180W,Stock price analysis through Statistical and Data Science tools,2021.0,2,1,False
+/works/OL28618235W,Building a Recommendation System with R,2015.0,2,2,False
+/works/OL35725743W,Practical Guide to Azure Cognitive Services,2023.0,2,3,False
+/works/OL4796886W,Grammatical evolution,2003.0,2,3,False
+/works/OL19121891W,Inductive logic programming,1992.0,2,1,True
+/works/OL20797884W,Inductive Logic Programming,2003.0,2,3,False
+/works/OL21094890W,Latest Advances in Inductive Logic Programming,2014.0,2,2,True
+/works/OL8362479W,Learning to classify text using support vector machines,2002.0,2,1,False
+/works/OL42394801W,Artificial Intelligence and Actuarial Science,2024.0,2,4,False
+/works/OL26573623W,Applications of Machine Learning in Wireless Communications,2019.0,2,2,False
+/works/OL16934958W,Principles and Theory for Data Mining and Machine Learning,2009.0,2,1,False
+/works/OL25234001W,Hands-On Machine Learning with Microsoft Excel 2019,2019.0,2,1,False
+/works/OL16947976W,Scalable optimization via probabilistic modeling,2006.0,2,2,False
+/works/OL17357597W,Introduction to Machine Learning with Python,2016.0,2,2,True
+/works/OL32398412W,Scikit-Learn Cookbook,2014.0,2,1,False
+/works/OL19546670W,Large Scale Machine Learning with Python,2016.0,2,3,False
+/works/OL28339264W,Hands-On Deep Learning Algorithms with Python,2019.0,2,1,False
+/works/OL27686783W,Designing Machine Learning Systems with Python,2016.0,2,1,True
+/works/OL2665219W,Robot shaping,1998.0,2,1,True
+/works/OL20680506W,Language Processing and Knowledge in the Web,2013.0,2,3,False
+/works/OL27686708W,NLTK Essentials,2015.0,2,1,False
+/works/OL26744498W,Transfer Learning,2018.0,2,3,False
+/works/OL20855441W,Future and Emerging Trends in Language Technology. Machine Learning and Big Data,2017.0,2,3,False
+/works/OL19079507W,Machine Learning of Natural Language,1989.0,2,2,False
+/works/OL20151677W,Natural Language Processing Recipes,2019.0,2,1,False
+/works/OL20739444W,Language Processing and Intelligent Information Systems,2013.0,2,5,False
+/works/OL45148906W,Sentiment Analysis in NLP,2026.0,2,1,False
+/works/OL20751091W,Introduction to Computer Vision Machine Learning and Deep Learning Applications Using Raspberry Pi,2020.0,2,3,False
+/works/OL16961072W,Knowledge Seeker - Ontology Modelling for Information Search and Management,2011.0,2,1,False
+/works/OL6542626W,Knowledge-Based Systems Techniques and Applications (4-Volume Set),2000.0,2,1,False
+/works/OL16932471W,Learning and adaption in multi-agent systems,2006.0,2,2,False
+/works/OL18724600W,Computational methods of feature selection,2007.0,2,1,False
+/works/OL12340748W,Learning with kernels,2001.0,2,1,False
+/works/OL2640191W,Machine Learning,1997.0,2,1,False
+/works/OL38387008W,Electronic Warfare and Artificial Intelligence,2024.0,2,1,False
+/works/OL19543192W,Pandas Cookbook,2017.0,2,1,True
+/works/OL20510782W,Kinesthetic Perception,2017.0,2,1,False
+/works/OL45607044W,Modern Data Mining with Python,2024.0,2,2,False
+/works/OL17953004W,Deep learning with keras,2017.0,2,2,False
+/works/OL45605338W,Learn Autonomous Programming with Python,2024.0,2,1,False
+/works/OL42536668W,Machine Learning for Beginners - 2nd Edition,2023.0,2,1,False
+/works/OL21063476W,Calculus of Thought,2013.0,2,1,False
+/works/OL20686902W,Artificial Neural Networks and Machine Learning -- ICANN 2013,2013.0,2,6,False
+/works/OL16946068W,Multiple Classifier Systems,2011.0,2,1,False
+/works/OL20151675W,PyTorch Recipes,2019.0,2,1,False
+/works/OL20855585W,Artificial Neural Networks and Machine Learning – ICANN 2017,2017.0,2,4,False
+/works/OL20884198W,Hands-On Neural Networks with TensorFlow 2.0,2019.0,2,1,False
+/works/OL20560111W,Generative Adversarial Networks Cookbook,2018.0,2,1,False
+/works/OL25242585W,Advanced Deep Learning with Keras,2018.0,2,1,False
+/works/OL24700202W,Hands-On Neural Networks with Keras,2019.0,2,1,False
+/works/OL25237064W,Deep Learning with Microsoft Cognitive Toolkit Quick Start Guide,2019.0,2,1,False
+/works/OL25233183W,Deep Learning with Pytorch Quick Start Guide,2018.0,2,1,False
+/works/OL25222784W,Hands-On Deep Learning for Games,2019.0,2,1,False
+/works/OL20701658W,Artificial Neural Networks and Machine Learning -- ICANN 2012,2012.0,2,5,False
+/works/OL2734539W,Learning from data,1998.0,2,1,False
+/works/OL19857407W,The Informational Complexity of Learning,1997.0,2,1,False
+/works/OL19899108W,Recurrent neural networks for prediction,2001.0,2,2,False
+/works/OL20723253W,Multiple Classifier Systems,2014.0,2,3,False
+/works/OL21143388W,Deep Learning Neural Networks,2016.0,2,1,False
+/works/OL21386178W,Recurrent Neural Networks for Prediction,2002.0,2,2,False
+/works/OL12343094W,From synapses to rules,2002.0,2,1,False
+/works/OL20510582W,Evolutionary Approach to Machine Learning and Deep Neural Networks,2018.0,2,1,False
+/works/OL20726769W,Artificial Neural Networks and Machine Learning -- ICANN 2014,2014.0,2,8,False
+/works/OL23303706W,Guidance for the verification and validation of neural networks,2007.0,2,3,False
+/works/OL28341811W,TensorFlow 2. 0 Quick Start Guide,2019.0,2,1,False
+/works/OL27686801W,Hands-On Deep Learning Architectures with Python,2019.0,2,2,False
+/works/OL28331454W,Generative Adversarial Networks Projects,2019.0,2,1,False
+/works/OL28328879W,Neural Network Projects with Python,2019.0,2,1,False
+/works/OL28323447W,Neural Networks with Keras Cookbook,2019.0,2,1,False
+/works/OL16970451W,Perspectives of Neural-Symbolic Integration,2007.0,2,1,False
+/works/OL27330833W,Bayesian Networks and Decision Graphs,2007.0,2,2,False
+/works/OL18348925W,Bayesian networks and decision graphs,2007.0,2,2,False
+/works/OL19851488W,From Synapses to Rules,2002.0,2,1,False
+/works/OL20781746W,Neuromorphic Cognitive Systems,2017.0,2,4,False
+/works/OL19849102W,Explanation-Based Neural Network Learning,1996.0,2,1,False
+/works/OL16767639W,Adaptive representations for reinforcement learning,2010.0,2,1,False
+/works/OL18291539W,Induction,1986.0,2,1,True
+/works/OL45608151W,MCQ for Python Users,2024.0,2,2,False
+/works/OL4465780W,Learning with nested generalized exemplars,1989.0,2,1,False
+/works/OL20807982W,Machine Learning in Medicine - Cookbook Two,2014.0,2,2,False
+/works/OL28354737W,A Brief History of Intelligence,2023.0,2,1,False
+/works/OL9074345W,Machine Learning and Data Mining in Pattern Recognition,2001.0,1,1,False
+/works/OL890612W,Techniques in computational learning,1992.0,1,1,False
+/works/OL9222999W,Machine Learning Proceedings 2000,2000.0,1,1,False
+/works/OL8700980W,Action Programming Languages (Synthesis Lectures on Artificial Intelligence and Machine Learning),2008.0,1,1,False
+/works/OL9146917W,Machine learning in bioinformatics,2008.0,1,1,False
+/works/OL9260806W,Advances in Learning Classifier Systems,2001.0,1,1,False
+/works/OL9250052W,Tensor Voting,2007.0,1,1,False
+/works/OL9410050W,Examining similarity,1992.0,1,1,False
+/works/OL9369076W,Ewsl-88,1998.0,1,1,False
+/works/OL9369079W,Use of Analogy and Induction (Research Notes in Artificial Intelligence),1989.0,1,1,False
+/works/OL9396905W,Neural Networks in the Environmental Sciences,,1,1,False
+/works/OL9516692W,2003 International Conference on Machine Learning and Cybernetics,2003.0,1,1,False
+/works/OL7951462W,ICML '01,2002.0,1,1,True
+/works/OL7951463W,ICML '02,2002.0,1,1,True
+/works/OL8133098W,Principles of machine learning,1992.0,1,1,False
+/works/OL8058692W,The Nature of Statistical Learning Theory (Information Science and Statistics),1999.0,1,1,False
+/works/OL8057824W,"Machine Learning: Ecml-95 : 8th European Conference on Machine Learning Heraclion, Crete, Greece, April 25-27, 1995",1995.0,1,1,True
+/works/OL769700W,Distributed artificial intelligence meets machine learning,1997.0,1,1,False
+/works/OL8537380W,Proceedings of the 2005 International Conference on Machine Learning and Cybernetics,2005.0,1,1,False
+/works/OL9870610W,The Methodology of Applying Machine Learning,1998.0,1,1,False
+/works/OL9889147W,Dimensionality Reduction (Chapman & Hall/Crc Computer Science & Data Analysis),2009.0,1,1,False
+/works/OL9890240W,Advances in Learning Theory,2003.0,1,1,False
+/works/OL9890256W,Machine Reconstruction of Human Control Strategies (Frontiers in Artificial Intelligence and Applications),2003.0,1,1,True
+/works/OL9890301W,The Problem of Tuning Metaheuristics (Diski: Dissertationen Zur Kuenstlichen Intelligenz),2005.0,1,1,False
+/works/OL9890302W,Graph Matching (Diski: Dissertationen Zur Kuenstlichen Intelligenz),2005.0,1,1,False
+/works/OL9890303W,"Meta-Learning: Strategies, Implementations, and Evaluations for Algorithm Selection",2005.0,1,1,False
+/works/OL9890332W,An inductive logic programming approach to statistical relational learning,2006.0,1,1,False
+/works/OL9890333W,"An Inductive Logic Programming Approach to Statistical Relational Learning (Frontiers in Artificial Intelligence and Applications, Vol. 148) (Frontiers in Artificial Intelligence and Applications)",2006.0,1,1,False
+/works/OL9767368W,Introduction to Machine Learning,2008.0,1,1,False
+/works/OL10090385M,Machine Learning,1991.0,1,3,False
+/works/OL26471154W,Cognitive Systems,2010.0,1,3,False
+/works/OL28885142W,Law of Artificial Intelligence and Smart Machines,2019.0,1,2,False
+/works/OL28993370W,"MacHine-Learning Based Sequence Analysis, Bioinformatics and Nanopore Transduction Detection",2011.0,1,1,False
+/works/OL2703426W,Computer systems that learn,1991.0,1,1,True
+/works/OL27071957W,Sequential Machine Learning,2015.0,1,1,False
+/works/OL28339297W,Machine Learning for OpenCV 4,2019.0,1,3,False
+/works/OL28620365W,Effective Amazon Machine Learning,2017.0,1,1,False
+/works/OL28618923W,Mastering Scala Machine Learning,2016.0,1,1,False
+/works/OL28619227W,Apache Spark Machine Learning Blueprints,2016.0,1,1,False
+/works/OL28596019W,Veri Biliminde R ile Veri Önişleme,2020.0,1,1,False
+/works/OL2842909W,Machine learning approach to natural language database interfacing,1995.0,1,1,False
+/works/OL29031306W,Unervised Learning Via Self-Organization,2014.0,1,4,False
+/works/OL29039666W,Python Machine Learning,2019.0,1,1,False
+/works/OL29067983W,Incremental Learning in Intelligent Systems,2017.0,1,3,False
+/works/OL28793640W,Machine Learning Proceedings 1994,2014.0,1,1,False
+/works/OL29987334W,Machine Learning with Python,2019.0,1,1,False
+/works/OL3017114W,Learning in automated manufacturing,1994.0,1,1,False
+/works/OL28326317W,Introduction to Wishart Matrix Moments,2018.0,1,3,False
+/works/OL28331713W,Introduction to Deep Reinforcement Learning,2018.0,1,5,False
+/works/OL28309613W,Sparse Sensing for Statistical Inference,2016.0,1,2,False
+/works/OL28331453W,Machine Learning Quick Reference,2019.0,1,1,False
+/works/OL28298371W,Bayesian Reinforcement Learning,2015.0,1,4,False
+/works/OL28179503W,Machine learning,1986.0,1,0,False
+/works/OL27349613W,Semantic Labeling of Places with Mobile Robots,2012.0,1,1,False
+/works/OL27394679W,Advances in Machine Learning and Data Science,2018.0,1,3,False
+/works/OL2732372W,Automatic learning techniques in power systems,1998.0,1,1,True
+/works/OL27378187W,Meta-Learning in Decision Tree Induction,2013.0,1,1,False
+/works/OL27333825W,Machine Learning and Robot Perception,2013.0,1,5,False
+/works/OL27686318W,Deep Learning for Image Processing Applications,2017.0,1,2,False
+/works/OL27387838W,Proceedings of Elm-2014,2016.0,1,5,False
+/works/OL27399167W,Machine Learning and Intelligent Communications,2018.0,1,2,False
+/works/OL27697389W,Learning Bayesian models with R,2015.0,1,1,True
+/works/OL27789429W,Regret Analysis of Stochastic and Nonstochastic Multi-Armed Bandit Problems,2012.0,1,2,False
+/works/OL27789433W,Determinantal Point Processes for Machine Learning,2012.0,1,2,False
+/works/OL27792815W,Metric Learning,2013.0,1,1,False
+/works/OL27842490W,Language and Chronology,2019.0,1,2,False
+/works/OL28004206W,Machine Learning and Data Science,2015.0,1,1,False
+/works/OL26558750W,Machine Learning in Healthcare Informatics,2013.0,1,1,False
+/works/OL26478310W,Handbook on Neural Information Processing,2013.0,1,1,False
+/works/OL26529890W,Machine Learning : ECML 2007,2007.0,1,5,False
+/works/OL27356952W,Machine Learning and Statistical Modeling Approaches to Image Retrieval,2013.0,1,3,False
+/works/OL26752433W,Uncertainty Modelling in Data Science,2018.0,1,5,False
+/works/OL29383811W,Getting Started with TensorFlow,2016.0,1,1,False
+/works/OL28771125W,A TEXTBOOK OF TENSOR CALCULUS,1987.0,1,1,False
+/works/OL5841791W,"Prediction, learning, and games",2006.0,1,1,False
+/works/OL5895139W,Multiple classifier systems,2005.0,1,1,False
+/works/OL5895172W,Biomimetic neural learning for intelligent robots,2005.0,1,1,True
+/works/OL5745136W,Machine learning for multimodal interaction,2005.0,1,1,False
+/works/OL5745081W,Switching and learning in feedback systems,2005.0,1,1,False
+/works/OL5743575W,Advanced lectures on machine learning,2004.0,1,1,True
+/works/OL5744040W,Algorithmic learning theory,2004.0,1,1,False
+/works/OL5781570W,Algorithmic inference in machine learning,2003.0,1,1,False
+/works/OL5068730W,A probabilistic reasoning-based approach to machine learning,1986.0,1,1,False
+/works/OL5068173W,An examination of the third stage in the analogy process,1986.0,1,1,False
+/works/OL5068174W,The structure-mapping engine,1987.0,1,1,False
+/works/OL518103W,Reusable components for knowledge modelling,2000.0,1,1,False
+/works/OL5136713W,Machine Intelligence,1990.0,1,1,False
+/works/OL5740979W,Proceedings of 2004 International Conference on Machine Learning and Cybernetics,2004.0,1,1,False
+/works/OL5742296W,Multiple classifier systems,2004.0,1,1,False
+/works/OL6209856W,"Mind versus Computer (Frontiers in Artificial Intelligence and Applications, 43)",1997.0,1,1,False
+/works/OL6034447W,Robust computer vision,2003.0,1,1,False
+/works/OL6706324W,Pattern recognition and machine learning,1971.0,1,1,True
+/works/OL6991918W,Introduction to learning machines,1970.0,1,1,False
+/works/OL6220945W,Prospects for artificial intelligence,1993.0,1,1,False
+/works/OL5260288W,Sequential methods in pattern recognition and machine learning,1968.0,1,1,False
+/works/OL5315820W,Machine learning in engineering,1992.0,1,1,False
+/works/OL5223395W,Conjunctive conceptual clustering,1984.0,1,1,False
+/works/OL5339775W,A theory and methodology of inductive learning,1983.0,1,1,False
+/works/OL5406371W,Können Computer denken?,1994.0,1,1,False
+/works/OL4984724W,Discrete sequence prediction and its applications,1992.0,1,1,False
+/works/OL5262992W,Machine learning of inductive bias,1986.0,1,1,False
+/works/OL44787088W,A theory of the serial position effect,1961.0,1,3,False
+/works/OL25236290W,Data Science Algorithms in a Week,2018.0,1,1,False
+/works/OL25186765W,"First Course in Machine Learning, Second Edition",2016.0,1,2,False
+/works/OL25234144W,Supervised Machine Learning with Python,2019.0,1,1,False
+/works/OL25229838W,R Machine Learning Projects,2019.0,1,1,False
+/works/OL25223165W,Advanced Machine Learning with R,2019.0,1,2,False
+/works/OL24006832W,Learning From Data,2012.0,1,1,True
+/works/OL23989141W,ICMLA 2005,2005.0,1,1,False
+/works/OL24809337W,Reasoning with probabilistic and deterministic graphical models,2013.0,1,1,True
+/works/OL25753004W,Machine Learning for Data Mining,2019.0,1,1,False
+/works/OL25753207W,Data Science with Python,2019.0,1,3,False
+/works/OL25749813W,Predicting Hotspots,2018.0,1,4,False
+/works/OL25848314W,Algorithmic Learning Theory,2006.0,1,3,False
+/works/OL25226783W,Hands-On Machine Learning with IBM Watson,2019.0,1,1,False
+/works/OL25720293W,Handbook of Machine Learning,2018.0,1,1,False
+/works/OL25624397W,Machine Learning and Knowledge Discovery in Databases,2016.0,1,5,False
+/works/OL25242969W,Hands-On Serverless Deep Learning with TensorFlow and AWS Lambda,2019.0,1,1,False
+/works/OL25243599W,Deep Learning with R for Beginners,2019.0,1,4,False
+/works/OL2633872W,Concurrent learning and information processing,1997.0,1,1,True
+/works/OL26335497W,Building Intelligent Cloud Applications,2019.0,1,2,False
+/works/OL25815129W,Artificial Intelligence and Machine Learning in Public Healthcare,2021.0,1,2,False
+/works/OL25702794W,Machine Learning Control - Taming Nonlinear Dynamics and Turbulence,2016.0,1,3,False
+/works/OL25694730W,Machine Learning Proceedings 1995,2016.0,1,2,False
+/works/OL25730533W,Knowledge-Driven Medicine,2021.0,1,3,False
+/works/OL25706470W,"Machine Learning, Optimization, and Big Data",2016.0,1,4,False
+/works/OL25728214W,Computational Statistics and Machine Learning,2015.0,1,2,False
