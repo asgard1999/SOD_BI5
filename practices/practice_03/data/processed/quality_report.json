@@ -1,0 +1,22 @@
+{
+  "input_rows": 251381,
+  "output_rows": 250631,
+  "exact_duplicates_removed": 750,
+  "ride_id_unique": true,
+  "critical_fields_complete": true,
+  "start_location_missing_rows": 170,
+  "end_location_missing_rows": 752,
+  "incomplete_coordinate_routes": 842,
+  "long_rides_over_24h": 80,
+  "duration_minutes_median": 7.733,
+  "duration_minutes_max": 1499.942,
+  "straight_distance_available_rows": 249789,
+  "checks": [
+    "ride_id_not_null_and_unique",
+    "critical_fields_not_null",
+    "duration_positive",
+    "known_categories",
+    "coordinates_within_teaching_bbox_when_present",
+    "distance_nonnegative_when_present"
+  ]
+}
