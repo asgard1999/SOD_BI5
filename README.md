@@ -6,6 +6,16 @@
 
 Практика 1 (`notebooks/01_exploration_template.ipynb`, `data/raw/trips*.csv`) к проекту не относится.
 
+## ДЗ 4 и практики
+
+- ДЗ 4: [dz4](dz4/README.md)
+- Практика 1: `notebooks/01_exploration_template.ipynb`
+- Практика 2: `practices/practice_02/02_api_html.ipynb`
+- Практика 3: `practices/practice_03/notebooks/03_citibike_template.ipynb`
+- Практика 4: `practices/practice_04/CitiBike_графики.ipynb`
+
+Для практик 3 и 4 нужен `citibike_202401_teaching_raw.csv` из архива практики 3: положить в `practices/practice_03/data/raw/` и в `practices/practice_04/`. В репозиторий он не добавлен.
+
 ## Исследовательский вопрос
 
 Как число изданий книги (`edition_count`) различается между десятилетиями первой публикации у книг по теме machine learning?
